@@ -194,6 +194,10 @@
       position: relative;
       padding-left: 14px;
     }
+    .cast-grid li.cast-away {
+      opacity: 0.42;
+      font-style: italic;
+    }
     .cast-grid li::before {
       content: "▪";
       position: absolute;
@@ -201,6 +205,14 @@
       color: var(--accent-bronze);
       font-size: 11px;
       top: 1px;
+    }
+
+    .npc-ledger {
+      margin-top: 24px;
+      margin-bottom: 12px;
+      font-size: 14.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
 
     .npc-block {
@@ -322,6 +334,151 @@
       max-width: 78%;
       height: auto;
       opacity: 0.82;
+    }
+
+    .vignette-sketch.vignette-prop-photo {
+      width: 280px;
+      opacity: 0.9;
+      border: 1px solid rgba(115, 79, 44, 0.35);
+      box-shadow: 0 6px 18px rgba(42, 26, 13, 0.18);
+      border-radius: 2px;
+    }
+
+    .chronicle-prop {
+      position: relative;
+      margin: 8px auto;
+      padding: 10px 10px 11px;
+      background: linear-gradient(180deg, #f8efd9 0%, #ead8b7 100%);
+      border: 1.5px solid rgba(115, 79, 44, 0.78);
+      outline: 1px solid rgba(115, 79, 44, 0.34);
+      outline-offset: -5px;
+      border-radius: 4px;
+      box-shadow:
+        0 8px 20px rgba(42, 26, 13, 0.26),
+        inset 0 0 14px rgba(139, 101, 60, 0.22);
+      transform: rotate(var(--tilt, 0deg));
+      text-align: center;
+      break-inside: avoid;
+      page-break-inside: avoid;
+      cursor: zoom-in;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .chronicle-prop:hover {
+      transform: rotate(0deg) scale(1.03);
+      box-shadow: 0 12px 26px rgba(42, 26, 13, 0.36);
+    }
+
+    .prop-corner {
+      position: absolute;
+      font-size: 9px;
+      line-height: 1;
+      color: rgba(116, 80, 44, 0.7);
+      pointer-events: none;
+    }
+    .prop-corner.tl { top: 2px; left: 4px; }
+    .prop-corner.tr { top: 2px; right: 4px; }
+    .prop-corner.bl { bottom: 2px; left: 4px; }
+    .prop-corner.br { bottom: 2px; right: 4px; }
+
+    .prop-frame {
+      overflow: hidden;
+      border-radius: 2px;
+      border: 1px solid rgba(86, 56, 30, 0.6);
+      background: #2b2118;
+    }
+
+    .prop-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      filter: sepia(0.08) contrast(1.03);
+    }
+
+    .chronicle-prop figcaption {
+      margin-top: 8px;
+      line-height: 1.22;
+    }
+
+    .prop-title {
+      display: block;
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: var(--accent-crimson);
+    }
+
+    .prop-subtitle {
+      display: block;
+      margin-top: 2px;
+      font-size: 11.5px;
+      font-style: italic;
+      color: var(--ink-muted);
+    }
+
+    .prop-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      align-items: flex-start;
+      margin: 20px 0 8px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .prop-scroll {
+      width: 100%;
+      max-width: 420px;
+    }
+
+    .prop-seal {
+      width: 100%;
+      max-width: 210px;
+    }
+
+    .prop-letter-row .chronicle-prop {
+      flex: 1 1 220px;
+      max-width: 265px;
+    }
+
+    /* Top & Footer Back-to-List Navigation */
+    .chronicle-nav {
+      position: relative;
+      z-index: 3;
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: flex-start;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #6a1f18;
+      text-decoration: none;
+      padding: 4px 10px;
+      border: 1px solid rgba(116, 80, 44, 0.45);
+      border-radius: 3px;
+      background: rgba(251, 243, 224, 0.62);
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .back-link:hover {
+      background: #6a1f18;
+      color: #f8eed9;
+      border-color: #6a1f18;
+    }
+
+    .footer-back {
+      display: block;
+      margin-top: 8px;
     }
 
     /* Dotted Edge Character Portraits */
@@ -532,8 +689,13 @@
         box-shadow: none;
       }
 
-      .cast-grid, .npc-block {
+      .cast-grid, .npc-block, .npc-ledger {
         font-size: 13px;
+      }
+
+      .npc-ledger {
+        margin-top: 14px;
+        margin-bottom: 8px;
       }
 
       .story-section {
@@ -590,6 +752,43 @@
         opacity: 1;
       }
 
+      .vignette-sketch.vignette-prop-photo {
+        width: 168px;
+      }
+
+      .chronicle-prop {
+        padding: 6px 6px 7px;
+        box-shadow: none;
+        transform: none;
+        background: #f5e8cc;
+        border-color: #86623a;
+      }
+
+      .prop-row {
+        gap: 12px;
+        margin: 12px 0 4px;
+      }
+
+      .prop-scroll {
+        max-width: 300px;
+      }
+
+      .prop-seal {
+        max-width: 150px;
+      }
+
+      .prop-letter-row .chronicle-prop {
+        max-width: 185px;
+      }
+
+      .prop-title { font-size: 10.5px; }
+      .prop-subtitle { font-size: 9.5px; }
+
+      .chronicle-nav,
+      .footer-back {
+        display: none !important;
+      }
+
       .chronicle-footer {
         margin-top: 10px;
         padding-top: 8px;
@@ -609,6 +808,10 @@
       <span class="corner tr" aria-hidden="true">❖</span>
       <span class="corner bl" aria-hidden="true">❖</span>
       <span class="corner br" aria-hidden="true">❖</span>
+
+      <nav class="chronicle-nav" aria-label="Chronicle navigation">
+        <a class="back-link" href="../index.html">&larr; All Chronicles</a>
+      </nav>
 
       <header class="chronicle-header">
         <div class="campaign-kicker">The Disappearance of Baile na Muice &middot; Campaign Chronicle</div>
@@ -634,13 +837,6 @@
 <li><strong>Sofia</strong>: <strong>Maeve Silverthorn</strong></li>
 <li><strong>Zach</strong>: <strong>Father Ned</strong></li>
       </ul>
-      <div class="npc-block">
-              <div class="npc-label">Key Figures &amp; NPCs</div>
-              <ul class="npc-list">
-                <li><strong>Padraig</strong>: The barkeeper and a former adventurer.</li>
-<li><strong>Tiernan</strong>: A close friend of Padraig's from Baile na Muice.</li>
-              </ul>
-            </div>
     </section>
   
 
@@ -693,6 +889,7 @@
   <li>Outside, <strong>Hanan</strong> slips off to look around and returns with a second body pulled from a ditch. Unsettled by the discovery, <strong>Broder</strong> decides to head out to investigate the town, and everyone except <strong>Father Ned</strong> follows.</li>
 <li>Left alone in the back with the unconscious <strong>Tiernan</strong>, <strong>Father Ned</strong> kills him by crushing his head with his mace. He tries to do it silently, but makes a loud bang, drawing <strong>Padraig</strong> in, who quietly notices the body and wordlessly draws his sword. <strong>Padraig</strong>, a former adventurer and close friend of Tiernan's, attacks despite <strong>Ned</strong> taking no hostile action, slashing <strong>Ned</strong>'s left arm for <strong>4 damage</strong>. <strong>Ned</strong> tries to persuade him to stand down and fails; <strong>Padraig</strong> swings a second time, narrowly missing, and <strong>Ned</strong> bolts out of the tavern.</li>
   </ul>
+            
           </div>
         </div>
       </section>
@@ -726,6 +923,7 @@
 <li><strong>Hanan</strong> stabs the creature in the head, but it seems mostly unbothered, turns to face him, and bites <strong>Hanan</strong> in the arm. <strong>Father Ned</strong> blasts it with <em>Guiding Bolt</em>, and <strong>Logan</strong> slices its head off. <strong>Hanan</strong> inspects the head and takes its temperature, noting that outside it is very cold while inside its neck is warm; he considers taking the head under the nearby bridge, but thinks better of it.</li>
 <li>Afterward, an argument breaks out over whether to make camp here or press on. <strong>Broder</strong> is deeply untrusting of <strong>Ned</strong>, muttering that <em>"you can never trust a man of the cloth,"</em> and questions him about his injury and bloody mace, to which <strong>Ned</strong> replies that he will tell all tonight, though heavy mistrust remains. Meanwhile, <strong>Torin</strong> tends to the bite wound on <strong>Hanan</strong>; the blood still drips, though it doesn't look as severe as the other bites they have seen. <strong>Logan</strong> rolls an <strong>Area</strong> (History) check and fails to recall anything about the region, and <strong>Broder</strong> also tries to figure out the area with no luck.</li>
   </ul>
+            
           </div>
         </div>
       </section>
@@ -758,6 +956,7 @@
 <li>Further along, <strong>Faolán</strong> spots a downed horse with someone trapped underneath and someone crying nearby, and runs up. The crying person turns sharply and leaps toward him dangerously, missing him and landing at his feet. <strong>Faolán</strong> strikes it in the face with a <strong>shillelagh</strong>, knocking it to the ground where it flails around, <strong>Torin Mór</strong> hits it with his quarterstaff, and <strong>Hanan</strong> finishes it off with a <strong>shortbow</strong> shot straight through its nape, retrieving his arrow afterward.</li>
 <li>The creature they just killed turns out to be a dead man with <strong>blue skin</strong> and bite wounds. Just beyond him, a second person lies twitching beneath the horse. <strong>Faolán</strong> checks the horse and the trapped man, realizes the horse is dead and the man is one of the creatures, and backs away sharply. True to form, <strong>Mórchloch</strong> tries to poke the creature, which lunges to bite him, though he pulls away just in time.</li>
   </ul>
+            
           </div>
         </div>
       </section>
@@ -790,6 +989,7 @@
 <li>The group rushes in to attack that creature: <strong>Father Ned</strong> and <strong>Faolán</strong> run up and land solid hits, while <strong>Broder</strong> charges in and misses.</li>
 <li><strong>Logan</strong> fires a shortbow shot that misses completely and nearly hits some of the group, <strong>Mor</strong> charges in with his greataxe and also misses his swing, and <strong>Torin</strong> launches into a <strong>two-footed flying kick</strong> through the air, snapping the creature's neck.</li>
   </ul>
+            
           </div>
         </div>
       </section>
@@ -823,6 +1023,7 @@
 <li><strong>Mor</strong> wakes <strong>Orton</strong> before leaving and tells him, <em>"No sleep."</em> <strong>Orton</strong> says <em>"ok..."</em> and falls right back asleep after they leave.</li>
 <li>Shortly after, <strong>Orton</strong> is forced to make a DEX saving throw with disadvantage, rolls a <strong>nat 1</strong>, passes his CON save, and still takes <strong>5 damage</strong> from a bite. <strong>Torin</strong> also makes a DEX saving throw with disadvantage, fails, rolls a <strong>17</strong> on his CON save, and is bitten on the arm for <strong>4 damage</strong>, waking everyone up to <strong>Orton</strong> squealing in terror.</li>
   </ul>
+            
           </div>
         </div>
       </section>
@@ -832,8 +1033,23 @@
     
       </main>
 
+      
+    <section class="cast-ledger npc-ledger">
+      <div class="ledger-header">
+        <span class="ornament">❖</span>
+        <h2>Key Figures &amp; NPCs</h2>
+        <span class="ornament">❖</span>
+      </div>
+      <ul class="npc-list">
+        <li><strong>Padraig</strong>: The barkeeper and a former adventurer.</li>
+<li><strong>Tiernan</strong>: A close friend of Padraig's from Baile na Muice.</li>
+      </ul>
+    </section>
+  
+
       <footer class="chronicle-footer">
         ✦ &nbsp; Recorded from session-01-chronicle.md &nbsp; ✦
+        <span class="footer-back"><a class="back-link" href="../index.html">&larr; Return to Campaign Chronicles</a></span>
       </footer>
     </div>
   </article>
@@ -850,7 +1066,7 @@
       const lb = document.getElementById("lightbox");
       const lbImg = document.getElementById("lightbox-img");
       const lbCap = document.getElementById("lightbox-caption");
-      document.querySelectorAll(".portrait-medallion").forEach((el) => {
+      document.querySelectorAll(".portrait-medallion, .chronicle-prop").forEach((el) => {
         el.addEventListener("click", () => {
           lbImg.src = el.dataset.fullsrc;
           lbImg.alt = el.dataset.caption;
