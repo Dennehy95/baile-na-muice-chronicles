@@ -1,0 +1,74 @@
+# Session 2 Chronicle
+
+### Cast & Party Mapping
+
+* **Aaron**: **Orton Meribald** (Dwarf Paladin)
+* **Aidan**: **Hanan** (Human Monk)
+* **Bryan**: **Faolán** (Human Druid)
+* **Daragh**: **Broder** (Human Barbarian)
+* **Mark Kearns**: **Torin Mór** (Goliath Monk)
+* **Mark McHugh**: **Logan Grimnar** (Human Paladin)
+* **Sam**: **Mórchloch An Gharda** (Goliath Barbarian)
+* **Sofia**: **Maeve Silverthorn** (High Elf Ranger) *(away)*
+* **Zach**: **Father Ned** (Human Cleric)
+* **NPCs**:
+  * **Órlaith**: A woman in her thirties sheltering in a cottage north of Baile na Muice — pretty, worn with stress, medium brown hair.
+  * **Fionnuala**: The local teacher; reportedly rode toward **Baile na gCrann** after a breakthrough about the affliction.
+  * **Cormac**: Wealthy merchant — heavy-set, bald, lord of the large house in town.
+  * **Dian Cécht**: Name on a sealed scroll **Broder** finds below the chapel.
+  * **Cillín**: Name on letters in **Cormac**'s house.
+
+---
+
+### 1. The Inn Ambush & Escape
+
+* Scarcely had sleep taken them when the inn of **Baile na Muice** erupted into violence. Shapes lunged from the dark at **Orton** and **Torin** where they lay.
+* **Logan** was first to move, loosing an arrow at the creature on **Orton** and **taking off its ear**. Still half-asleep, **Father Ned** groggily charged that same foe and swung wide with his mace, missing completely. From the rafters above the hearth, **Hanan** drew and put a shaft through the skull of **Torin**'s attacker; it collapsed onto **Torin**, **twitching and spasming wildly**. **Torin** seized it and slammed it into the wall.
+* **Orton** slashed the creature attacking him, opening its belly with his longsword and exposing a tangle of intestines. **Faolán** twisted his fingers around a ball of flame coalesced in his palm. He flung it at the creature, but it missed, striking the wall behind it. Flames began to lick up along the timbers. In retaliation the creature bit down hard into **Orton**'s shoulder. **Logan**, gripped by terror, called on the divine and felt *Divine Favour* settle on him; overconfident, he swung wildly and his sword flew from his grip across the room **[NAT 1]**.
+* **Father Ned**, shaking off sleep, noticed the creature on **Orton**'s shoulder and answered with *Firebolt*, blasting the earless thing still harrying him; it burst alight and collapsed into the burning wall, and the stench that followed was unbearable. Meanwhile the creature **Torin** had driven into the wall struggled up, slashed at him, and missed as **Torin** slipped aside. **Hanan** dropped from the beams, dagger first, and crushed the last attacker's head into the boards **[NAT 20]**.
+* Flames clawed at the ceiling. The party fled through the front door, with it being the only entrance not engulfed in flames. **Orton**, on the way out, scooped up **Logan**'s abandoned blade. Outside, **Faolán** called down *Create Water* in a torrent over the roof — enough to calm the outer blaze, not the inferno within. **Broder**, watching, looked almost impressed.
+* **Hanan** lingered near the heat, peering through smoke just in time to catch the last charred corner of a poster: *Cormac's Hut* **[NAT 20]**. It crumbled to ash in his hand. The heat and smoke singed lightly at his lungs before he pulled away.
+
+### 2. The Church & The Stables
+
+* While the inn burned, **Broder** and **Mórchloch** made for the church — one door barricaded, the other hanging open, with a frantic sound within.
+* **Mórchloch** shattered the barricade and stepped into a stone records room, lit but for one corner where something whimpered. A creature sprang at him; he slipped its jaws on a Dexterity save (**13**). **Broder** raged, split lung from shoulder with his greataxe, and took a bite on the arm for his trouble. **Mórchloch**, seeing **Broder** wounded, came apart and halved the thing at the waist without effort.
+* **Broder** dragged the head aside, muttered *"Ughh!"*, and found among the ledgers a scroll sealed with wax that matched the emblem on his arm ring. He pocketed it without a word. **Mórchloch** grabbed his arm screaming *"Nooo!"* **Broder** wiped the blood. *"It's fine."*
+* They emerged to see the inn a pillar of fire and sprinted back toward the others — just as the stables exploded outward with a *BANG*. Two figures rushed into the street.
+* **Broder**, burning Inspiration, drove the left-hand foe into the storehouse wall. **Faolán**'s *Thunderwave* flung the other flat. Half-gutted, one still slashed at **Orton** and missed; the second clawed **Faolán** for **3** damage before **Mórchloch** bisected it. **Father Ned**, stepping out from under the rain, missed with *Firebolt* and set the stable roof alight. **Logan**'s javelin pinned the last through the chest.
+* Then the yard filled with movement: a hooded rider bursting from the stables, silhouettes in doorways, a fresh pack pouring from behind the buildings. **Torin** read their intent at a glance. **Hanan** called out — *"Who are you guys, erm, are you okay!?"* — and a gravel voice answered from the dark: *"HELP."*
+* **Mórchloch** urged the chapel. **Faolán** looked to **Broder**; **Broder** looked to **Faolán** — *"Leader?"* — and **Faolán** agreed: *"Mor's right, to the chapel."* **Orton** returned **Logan**'s sword as they ran. **Hanan** hesitated at the cry, found himself alone, and hurried after.
+
+### 3. The Chapel, Split Threads & Órlaith's Cottage
+
+* Inside the chapel the party scattered: **Torin**, **Hanan**, and **Faolán** upstairs; **Broder** and **Mórchloch** below, finding little but dust and dread. **Orton** and **Father Ned** stumbled in; **Ned** put **Mórchloch** to work barricading the door — *"Sure boss."*
+* Outside, **Ned** spied a woman crouched by the well. She fled north. He pleaded with **Mórchloch** and shouted after her: *"C'mere for help, we can make it out together!"* She called back: *"Are... are you bit?!"* When **Ned** swore he was not, she told them to meet her at the cottage to the north — she had something she must do at home — and vanished into the lanes.
+* Below, beside the halved corpse the table had nicknamed *Chappelle Roan*, **Broder** tried to read his scroll in private. **Logan** joined him, caught the pocketing, and bristled at the thought of theft from a sacred place. **Broder** insisted the scroll was not religious; **Logan** relented, but something between them had cracked.
+* On the roof, **Torin**, **Hanan**, and **Faolán** watched the northern cottage flicker with lamplight beside the bulk of a merchant's house. **Ned** tended bites: **Orton**'s shoulder turning black, **Torin**'s wound angry and red, **Broder**'s looking almost nothing at all once **Faolán** reached him.
+* *"Hey... who was on watch last night?"* **Hanan** asked. **Logan** and **Father Ned** took the watch. **Orton** apologized for sleeping; **Faolán** smiled — *"Easy to forgive and forget"* — and traded a quiet look with **Hanan**.
+* While the chapel settled, **Hanan** and **Faolán** slipped out the back toward the northern light. **Torin** climbed the bell tower (**21** on Perception) and kept them in sight over silent streets and dying fires.
+* At the cottage door **Faolán** knocked — *"Howarya :)"* — and **Órlaith** answered with ladle and dagger until they proved their arms unbitten. She let them in, asked after **Baile na gCaorach** and **Padraig**, and listened as **Faolán** told how they had come and how **Fionnuala**'s townsfolk had turned on them.
+* When she asked if anyone was sick, **Faolán** lied — *"...no"* — until **Órlaith** caught him: *"You think because I'm a woman I'd fall for lies?"* **Hanan** told the truth. She spoke of **Fionnuala**'s breakthrough, of **Baile na gCrann** where the plague had first touched the woods they knew as boys, and of **Cormac** — the fattest, baldest, richest man in town. **Hanan** remembered the charred sign. She left by the back and told them to take what they needed.
+* Back at the chapel **Broder** asked **Logan** if he knew **Dian Cécht**. He showed the wax seal beside his thousand-year-old arm ring. *"I need to find this Dian Cécht. I think he is in trouble."* **Logan** set a hand on his chest. *"I appreciate you telling me, I will help you."*
+
+### 4. The Midnight Vigil & Morning Revelations
+
+* Wind, distant crashes, and the glow of fires marked the night while **Logan** and **Father Ned** kept watch.
+* **Ned** woke **Orton** with a murmur — *"If there is a place for redemption..."* **Orton** failed a Constitution save and shivered with an unnatural cold **[NAT 1]**. **Logan** draped a blanket over him; **Ned** wrapped him in his robe — yet **Orton**'s skin burned to the touch.
+* **Ned**'s Medicine check (**20**) laid bare the blackened bite. **Orton** poured every charge of *Lay on Hands* into himself; nothing changed. Quietly **Ned** admitted he had seen this before — **Tiernan**, at the tavern — and had put the victim down. **Logan** stepped between them. *"Let's not make a decision tonight."* He would protect **Orton**, whatever he thought of **Ned**.
+* **Ned** slept below. **Orton** trusted **Logan** enough to rest at last, and **Logan** watched alone until morning.
+* **Torin**'s bite had faded. **Broder** whispered *"Thanks to Freya"* as **Faolán** checked him. **Orton** woke wrecked. **Ned** inspected the wound for magic and felt power too vast for ordinary healing to touch **[NAT 20]**.
+* In the chapel daylight, **Logan** demanded the truth of the inn. **Ned** told how he had killed **Tiernan** and fled. **Faolán** asked whether **Padraig** had been all right with that. **Broder** hefted a handaxe and told **Ned** to talk. **Logan** accused him — *"You took an innocent life—can't trust a man of the cloth. He doesn't speak for the Church."* **Ned** answered for the *Church of the True*. **Hanan** stood with **Ned**; **Broder** with his doubts about **Logan**.
+* **Ned** described the woman and the northern cottage; **Faolán** pointed the way. **Morchloch** remembered her question — *are you bit?* — and hoped she might help **Orton**. **Hanan** urged stealth; **Morchloch** crashed about yelling *"Meee!"* until **Hanan** snapped: *"Sit the fuck down—no bite people!"* **Ned** reclaimed his robe and bandaged **Orton**'s shoulder with the strips.
+
+### 5. Cormac's House, The Gates & Escape
+
+* In **Órlaith**'s cottage **Hanan** attuned to a flowering **Staff of Flowers**; **Faolán** found a *Potion of Healing*. **Broder** wanted to know who had burned the inn and called **Orton** out for sleeping on watch; **Ned** spoke of spells gone wrong in panic, and **Broder** ruled: *"Well, from now on, let's practice spells outside."*
+* **Hanan** and **Faolán** briefed the rest on **Órlaith**, **Fionnuala**, **Baile na gCrann**, and **Cormac**. **Orton** agreed to be carried only on one condition: *"If I turn into one of those things, put me down."* **Father Ned** helped bear him and earned **Inspiration**.
+* They crept toward the merchant's house — **Mórchloch** at the front, **Torin** and **Broder** at the rear, **Hanan** and **Faolán** on the balcony. **Ned** opened a barrel and recoiled from the stench. **Orton** stayed with **Logan**, not **Mórchloch**.
+* Upstairs **Faolán** saw a fat, bald man slumped within, deaf to the noise. **Mórchloch** poked **Cormac**; **Hanan** felt a labored pulse, then a second pass revealed the black bite. **Mórchloch** found a key. *"We have to help this man for Órlaith!"* **Faolán** insisted. They hauled **Cormac** down; **Faolán** asked **Torin** for *Cure Wounds*, whispering that he did not trust **Ned** near the bitten.
+* **Faolán** found a cart with a wheel stripped of spokes. Guided by **Torin**, **Hanan** carved replacements until the axle could bear the merchant's weight **[NAT 20]**.
+* **Ned** judged that amputation would not stop the magic in **Orton**'s arm. At **Cormac**'s desk **Hanan** and **Faolán** found letters naming **Cillín**; **Torin** tripped on the threshold.
+* They loaded the cart. A screech rose from the center of town; a crowd of the afflicted poured west through the gate. **Hanan** and **Faolán** knew the forest roads — east was the only sane exit. They moved in a cautious file, scouts ahead, **Orton** struggling behind.
+* At the east gate some two dozen blocked the way. **Torin** shooed a pig toward the north gate; the creatures did not care. Then a rider on a **pale white horse** tore past, shouting; at his cry the southern pack scattered. **Faolán** caught a deep voice urging them to run and something wolf-like in the sound. **Hanan** saw reins in one hand, the other's rider glancing back — face hidden.
+* The party slipped through and left **Baile na Muice** behind. By the road's mercy, they had all reached **Level 2**.
