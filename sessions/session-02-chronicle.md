@@ -13,7 +13,7 @@
 * **Zach**: **Father Ned** (Human Cleric)
 * **NPCs**:
   * **Órlaith**: A woman in her thirties sheltering in a cottage north of Baile na Muice, pretty, but her face was worn with stress, with medium length brown hair.
-  * **Fionnuala**: The local teacher; reportedly rode toward **Baile na gCrann** after a breakthrough about the affliction.
+  * **Fionnuala**: **Órlaith**'s teacher; reportedly rode toward **Baile na gCrann** after a breakthrough about the affliction.
   * **Cormac**: Wealthy merchant, heavy-set, bald, lord of the large house in town.
   * **Dian Cécht**: Name on a sealed scroll **Broder** finds below the chapel.
   * **Cillín**: Name on letters in **Cormac**'s house.
