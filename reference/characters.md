@@ -61,7 +61,7 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 
 **Appearance**
 
-> Youthful, lean human man with tousled, dark brown curly hair, light stubble and a thoughtful, slightly weary expression. Light skin, moss-green eyes. Relaxed, observant posture rather than a fighter's stance.
+> Youthful, lean human man with tousled, dark brown curly hair, light stubble, freckles and a thoughtful, slightly weary expression. Light skin, moss-green eyes. Scars (always visible): a thin, pale, healed scar running diagonally across the front of his throat, and three parallel diagonal claw scars, healed pink-red, across his LEFT forearm. Relaxed, observant posture rather than a fighter's stance.
 
 **Clothing & armour**
 
@@ -69,15 +69,15 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 
 **Equipment & weapons**
 
-> Gnarled wooden staff or shillelagh. Wooden mug (in the portrait). Shield: a plain, standard round wooden shield with an iron rim and boss, with no paint, emblem or decoration. Handed a Potion of Healing he found to Broder in Session 2. Spells seen in play: Produce Flame, Create Water, Thunderwave.
+> Shillelagh: a gnarled, knotted wooden staff, roughly his own height, with ivy or vine wound near the top (as in the portrait). Wooden mug (in the portrait). Shield: a plain, standard round wooden shield with an iron rim and boss, with no paint, emblem or decoration. Handed a Potion of Healing he found to Broder in Session 2. Spells seen in play: Produce Flame, Create Water, Thunderwave.
 
 **Distinctive details**
 
-> Three parallel claw scars on the LEFT forearm. Silver wolf-head clasp on the cloak and a wooden cross pendant (Faith: Christianity, Pagan). Clawed across the upper arm by a creature at the stables in Session 2.
+> Neck scar across the front of the throat (old, healed; predates the campaign). Three parallel claw scars on the LEFT forearm, from breaking up a fight between a wolf and a huge bear-like creature. Silver wolf-head clasp on the cloak and a wooden cross pendant (Faith: Christianity, Pagan). Clawed across the upper arm by a creature at the stables in Session 2.
 
 **Image-generation notes**
 
-> Keep the three claw scars on the left forearm in any new image. Moss-green eyes, curly dark hair, young face. Brown and moss palette, Irish ruins and green hills behind him. Include his plain, undecorated round wooden shield. Do not make him bulky or armoured.
+> Always show both scar sets: the thin diagonal scar across the front of his throat (keep the neckline open so it shows) and the three claw scars on his LEFT forearm (sleeve pushed back). In any full-figure or seated scene, include his gnarled shillelagh and his plain, undecorated round wooden shield, held or leaning beside him if he is seated. Moss-green eyes, curly dark hair, freckles, young face. Brown and moss palette. Do not make him bulky or armoured.
 
 ## Father Ned
 
