@@ -6,21 +6,61 @@
   <title>Baile na Muice: Character Visual Reference</title>
   <style>
   :root { color-scheme: light; }
+  html { scroll-padding-top: 0; }
   body { margin: 0; background: #e9dcc0; color: #2b1d12; font: 17px/1.6 Georgia, "Times New Roman", serif; }
-  main { max-width: 860px; margin: 0 auto; padding: 32px 24px 64px; background: #f4ead4; box-shadow: 0 0 24px rgba(60,40,20,.25); }
+  main { max-width: 860px; margin: 0 auto; padding: 0 24px 64px; background: #f4ead4; box-shadow: 0 0 24px rgba(60,40,20,.25); min-height: 100vh; }
+  .tabs { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; gap: 6px; padding: 14px 0 12px; background: #f4ead4; border-bottom: 2px solid #b89b6c; margin-bottom: 20px; }
+  .tab-link { font-size: 14px; text-decoration: none; color: #6b1f14; border: 1px solid #b89b6c; border-radius: 4px; padding: 4px 10px; background: #efe1c4; white-space: nowrap; }
+  .tab-link:hover { background: #e4cfa6; }
+  .tab-npcs { margin-left: auto; }
+  .tab { scroll-margin-top: 200px; }
+  body:has(.tab:target) .tab:not(:target) { display: none; }
+  body:not(:has(.tab:target)) .tab:not(#home) { display: none; }
+  body:has(#home:target) .tab-home, body:not(:has(.tab:target)) .tab-home { background: #6b1f14; color: #f4ead4; border-color: #6b1f14; }
+  body:has(#broder:target) .tab-broder { background: #6b1f14; color: #f4ead4; border-color: #6b1f14; }
+  body:has(#faolan:target) .tab-faolan { background: #6b1f14; color: #f4ead4; border-color: #6b1f14; }
+  body:has(#father-ned:target) .tab-father-ned { background: #6b1f14; color: #f4ead4; border-color: #6b1f14; }
+  body:has(#hanan:target) .tab-hanan { background: #6b1f14; color: #f4ead4; border-color: #6b1f14; }
+  body:has(#logan-grimnar:target) .tab-logan-grimnar { background: #6b1f14; color: #f4ead4; border-color: #6b1f14; }
+  body:has(#maeve-silverthorn:target) .tab-maeve-silverthorn { background: #6b1f14; color: #f4ead4; border-color: #6b1f14; }
+  body:has(#morchloch-an-gharda:target) .tab-morchloch-an-gharda { background: #6b1f14; color: #f4ead4; border-color: #6b1f14; }
+  body:has(#orton-meribald:target) .tab-orton-meribald { background: #6b1f14; color: #f4ead4; border-color: #6b1f14; }
+  body:has(#torin-mor:target) .tab-torin-mor { background: #6b1f14; color: #f4ead4; border-color: #6b1f14; }
+  body:has(#npcs:target) .tab-npcs { background: #6b1f14; color: #f4ead4; border-color: #6b1f14; }
   h1 { font-size: 2rem; color: #6b1f14; margin-top: 0; }
-  h2 { color: #6b1f14; border-bottom: 1px solid #b89b6c; padding-bottom: 4px; margin-top: 2.4em; }
+  h2 { color: #6b1f14; border-bottom: 1px solid #b89b6c; padding-bottom: 4px; margin-top: 1.2em; }
+  .tab > h2:first-child { margin-top: 0; }
   blockquote { margin: .3em 0 1em; padding: 0 0 0 14px; border-left: 3px solid #b89b6c; }
   p > img { display: block; max-width: 100%; max-height: 560px; margin: 12px auto; border: 1px solid #8a6a44; box-shadow: 0 2px 8px rgba(0,0,0,.25); }
+  @media (max-width: 600px) {
+    body { font-size: 16px; }
+    main { padding: 0 14px 48px; }
+    .tabs { flex-wrap: nowrap; overflow-x: auto; padding: 10px 0; }
+    .tab-npcs { margin-left: 0; }
+  }
 </style>
 </head>
 <body>
 <main>
-<h1 id="baile-na-muice-character-visual-reference">Baile na Muice: Character Visual Reference</h1>
+  <nav class="tabs" aria-label="Characters">
+    <a href="#home" class="tab-link tab-home">Home</a>
+    <a href="#broder" class="tab-link tab-broder">Broder</a>
+    <a href="#faolan" class="tab-link tab-faolan">Faolán</a>
+    <a href="#father-ned" class="tab-link tab-father-ned">Father Ned</a>
+    <a href="#hanan" class="tab-link tab-hanan">Hanan</a>
+    <a href="#logan-grimnar" class="tab-link tab-logan-grimnar">Logan Grimnar</a>
+    <a href="#maeve-silverthorn" class="tab-link tab-maeve-silverthorn">Maeve Silverthorn</a>
+    <a href="#morchloch-an-gharda" class="tab-link tab-morchloch-an-gharda">Mórchloch An Gharda</a>
+    <a href="#orton-meribald" class="tab-link tab-orton-meribald">Orton Meribald</a>
+    <a href="#torin-mor" class="tab-link tab-torin-mor">Torin Mór</a>
+    <a href="#npcs" class="tab-link tab-npcs">NPCs</a>
+  </nav>
+  <section id="home" class="tab">
+<h1>Baile na Muice: Character Visual Reference</h1>
 <p><em>Original portraits and editable character notes for the D&amp;D campaign "The Disappearance of Baile na Muice".</em></p>
 <p><strong>Purpose:</strong> use these portraits as the campaign's visual source of truth. Appearance and equipment notes are current to the end of Session 2 (December 2026).</p>
 <p><strong>Roster (nine characters):</strong> Broder, Faolán, Father Ned, Hanan, Logan Grimnar, Maeve Silverthorn, Mórchloch An Gharda, Orton Meribald, Torin Mór.</p>
-<h2 id="campaign-visual-rules--party-scale">Campaign Visual Rules &amp; Party Scale</h2>
+<h2>Campaign Visual Rules &amp; Party Scale</h2>
 <p><strong>Style</strong></p>
 <blockquote>
 <p>Gritty Irish dark-fantasy realism: realistic faces and worn, hand-made gear, muted earth tones (peat brown, moss green, slate grey), overcast skies, Celtic knotwork, standing stones, ruins and green hills. Avoid cartoon, anime or glossy game-render looks.</p>
@@ -41,7 +81,10 @@
 <blockquote>
 <p>Aaron (Orton), Aidan (Hanan), Bryan (Faolán), Daragh (Broder), Mark Kearns (Torin Mór), Mark McHugh (Logan Grimnar), Sam (Mórchloch), Sofia (Maeve), Zach (Father Ned).</p>
 </blockquote>
-<h2 id="broder">Broder</h2>
+
+</section>
+<section id="broder" class="tab">
+<h2>Broder</h2>
 <p><img src="images/broder.png" alt="Portrait of Broder" /></p>
 <p><strong>Appearance</strong></p>
 <blockquote>
@@ -63,7 +106,10 @@
 <blockquote>
 <p>Use the current portrait only. Long blonde hair with thin side and temple braids and one thick braid falling over his right shoulder; close-trimmed blonde beard. Keep the double-headed engraved axe, the fur mantle, and the interlaced Nordic/Celtic knotwork on the left forearm running up past the elbow toward the bicep. Stoic, grounded pose; cold mountain or overcast backdrop suits him.</p>
 </blockquote>
-<h2 id="faolán">Faolán</h2>
+
+</section>
+<section id="faolan" class="tab">
+<h2>Faolán</h2>
 <p><img src="images/faolan.png" alt="Portrait of Faolán" /></p>
 <p><strong>Appearance</strong></p>
 <blockquote>
@@ -85,7 +131,10 @@
 <blockquote>
 <p>Keep the three claw scars on the left forearm in any new image. Moss-green eyes, curly dark hair, young face. Brown and moss palette, Irish ruins and green hills behind him. Include his plain, undecorated round wooden shield. Do not make him bulky or armoured.</p>
 </blockquote>
-<h2 id="father-ned">Father Ned</h2>
+
+</section>
+<section id="father-ned" class="tab">
+<h2>Father Ned</h2>
 <p><img src="images/father-ned.png" alt="Portrait of Father Ned" /></p>
 <p><strong>Appearance</strong></p>
 <blockquote>
@@ -107,7 +156,10 @@
 <blockquote>
 <p>Use the current portrait. Keep him slender, old but fit, in worn white-and-gold plate with the cream tabard and cloak, richly adorned with holy symbols, and with the large heater shield (gold cross, sunburst and laurel). A ruined stone chapel suits the backdrop. Avoid cartoonish or game-render looks. Greying hair and beard as in the portrait. Mace (lock for all images): Long-hafted flanged mace with a dark, worn, unwrapped shaft; tarnished gold/brass rounded pommel cap with a beaded collar, a mid-haft gold band with a small sunburst/star device, and a flared, fluted gold neck; darkened-steel flanged head of vertical leaf-shaped flanges with worn bright edges, grimy recesses and a short tip (full flange count not visible; no holy symbol clearly visible on the head); held vertical, head down, right hand resting on the pommel.</p>
 </blockquote>
-<h2 id="hanan">Hanan</h2>
+
+</section>
+<section id="hanan" class="tab">
+<h2>Hanan</h2>
 <p><img src="images/hanan.png" alt="Portrait of Hanan" /></p>
 <p><strong>Appearance</strong></p>
 <blockquote>
@@ -129,7 +181,10 @@
 <blockquote>
 <p>Monk; the bow and daggers reflect his scouting habits. Keep him unarmored and light. Woodland setting with a thatched cottage and fence suits the portrait. Do not add heavy armour or a sword.</p>
 </blockquote>
-<h2 id="logan-grimnar">Logan Grimnar</h2>
+
+</section>
+<section id="logan-grimnar" class="tab">
+<h2>Logan Grimnar</h2>
 <p><img src="images/logan-grimnar.png" alt="Portrait of Logan Grimnar" /></p>
 <p><strong>Appearance</strong></p>
 <blockquote>
@@ -151,7 +206,10 @@
 <blockquote>
 <p>Keep the dark, tattered cross cloak and the bow and quiver. Moody, dark background, stern frontal pose. Do not brighten the armour or make him look clean or ceremonial.</p>
 </blockquote>
-<h2 id="maeve-silverthorn">Maeve Silverthorn</h2>
+
+</section>
+<section id="maeve-silverthorn" class="tab">
+<h2>Maeve Silverthorn</h2>
 <p><img src="images/maeve-silverthorn.png" alt="Portrait of Maeve Silverthorn" /></p>
 <p><strong>Appearance</strong></p>
 <blockquote>
@@ -173,7 +231,10 @@
 <blockquote>
 <p>Keep the silver-white braids, green cloak and moonlit night palette. Elegant and dangerous rather than delicate. Shorter than Faolán, Hanan, Father Ned, Logan and Broder.</p>
 </blockquote>
-<h2 id="mórchloch-an-gharda">Mórchloch An Gharda</h2>
+
+</section>
+<section id="morchloch-an-gharda" class="tab">
+<h2>Mórchloch An Gharda</h2>
 <p><img src="images/morchloch-an-gharda.png" alt="Portrait of Mórchloch An Gharda" /></p>
 <p><strong>Appearance</strong></p>
 <blockquote>
@@ -195,7 +256,10 @@
 <blockquote>
 <p>Keep him all stone with the moss, the green rune glow and the Celtic spiral motifs. Low heroic camera angle against a Celtic high cross and ruined arch. Tallest and broadest in the party along with Torin Mór.</p>
 </blockquote>
-<h2 id="orton-meribald">Orton Meribald</h2>
+
+</section>
+<section id="orton-meribald" class="tab">
+<h2>Orton Meribald</h2>
 <p><img src="images/orton-meribald.png" alt="Portrait of Orton Meribald" /></p>
 <p><strong>Appearance</strong></p>
 <blockquote>
@@ -217,7 +281,10 @@
 <blockquote>
 <p>Chain mail and the sunburst cloak and shield, longsword. Show the blackened shoulder bite and bandage strips for current-story images.</p>
 </blockquote>
-<h2 id="torin-mór">Torin Mór</h2>
+
+</section>
+<section id="torin-mor" class="tab">
+<h2>Torin Mór</h2>
 <p><img src="images/torin-mor.png" alt="Portrait of Torin Mór" /></p>
 <p><strong>Appearance</strong></p>
 <blockquote>
@@ -239,7 +306,10 @@
 <blockquote>
 <p>Monk, not a heavy fighter: keep him unarmored with the quarterstaff. Grey skin, dark beard, ochre tunic and green cloak against misty ruins and heather. Tall and broad, with Mórchloch the largest in the party.</p>
 </blockquote>
-<h2 id="key-npcs">Key NPCs</h2>
+
+</section>
+<section id="npcs" class="tab">
+<h2>Key NPCs</h2>
 <blockquote>
 <p>Details are limited to what has been established in play. Gaps are marked and should be filled as the story reveals more.</p>
 </blockquote>
@@ -274,6 +344,7 @@
 <p>Appears on a pale white horse. Face hidden, reins in one hand, glancing back. Deep voice with something wolf-like in it. His cry stopped the afflicted pack and opened a gap in the road. Identity unknown.</p>
 </blockquote>
 
+</section>
 </main>
 </body>
 </html>
