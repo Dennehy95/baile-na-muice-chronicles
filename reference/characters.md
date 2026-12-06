@@ -181,11 +181,11 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 
 **Appearance**
 
-> Goliath, towering over the party. His whole body is living stone: weathered grey rock with moss and heather growing in the cracks, a blocky face with glowing green eyes.
+> Goliath, towering over the party. His whole body is living stone: weathered grey rock with moss and heather growing in the cracks. Head and face: a blocky, square, carved-stone head like a weathered statue, with no hair, no beard and no eyebrows; only a few small sprigs of leaves or moss on the crown. Carved Celtic spirals and knotwork on the cheeks and brow, a carved band down the centre of the forehead, and glowing green eyes under a heavy stone brow. The face is a mask-like stone carving, not a human face.
 
 **Clothing & armour**
 
-> Moss-stained tartan wrap and cloak in dark green and blue, a heavy belt with a round bronze boss, and carved Celtic knotwork across his armour plates. Stone-gauntleted forearms.
+> A woven tartan (plaid) wrap and shoulder cloak in dark green and navy blue, with fringed, frayed edges, pinned at the shoulder with a round bronze Celtic brooch and hanging down the front as a sash. It is real woven cloth with a visible check pattern, lightly moss-stained, not a cloak of moss. He also wears a heavy belt with a round bronze boss, and carved Celtic knotwork across his armour plates. Stone-gauntleted forearms.
 
 **Equipment & weapons**
 
@@ -197,7 +197,7 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 
 **Image-generation notes**
 
-> Keep him all stone with the moss, the green rune glow and the Celtic spiral motifs. Low heroic camera angle against a Celtic high cross and ruined arch. Tallest and broadest in the party along with Torin Mór.
+> Keep him all stone with the moss, the green rune glow and the Celtic spiral motifs. His head is a bare, blocky carved-stone face: never give him hair, a beard or human features. His cloak and wrap must be the dark green and navy tartan with a visible check pattern, not plain moss or a moss cape. Low heroic camera angle against a Celtic high cross and ruined arch. Tallest and broadest in the party along with Torin Mór.
 
 ## Orton Meribald
 
