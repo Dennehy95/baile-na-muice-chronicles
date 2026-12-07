@@ -58,6 +58,7 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 ## Faolán
 
 ![Portrait of Faolán](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/faolan.png)
+![Faolán seated by the inn fireplace, shillelagh and shield beside him](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/faolan-inn-fireside.png)
 
 **Appearance**
 
