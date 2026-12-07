@@ -178,6 +178,7 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 ## Mórchloch An Gharda
 
 ![Portrait of Mórchloch An Gharda](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/morchloch-an-gharda.png)
+![Mórchloch on a clifftop, greataxe over his shoulder](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/morchloch-an-gharda-cliff.png)
 
 **Appearance**
 
