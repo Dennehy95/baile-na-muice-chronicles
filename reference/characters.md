@@ -59,6 +59,7 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 
 ![Portrait of Faolán](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/faolan.png)
 ![Faolán seated by the inn fireplace, shillelagh and shield beside him](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/faolan-inn-fireside.png)
+![Faolán casting shillelagh: green glow, vines and extra bloom on the staff](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/faolan-casting-shillelagh.png)
 
 **Appearance**
 
@@ -70,7 +71,7 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 
 **Equipment & weapons**
 
-> Shillelagh: a gnarled, knotted wooden staff, roughly his own height, with ivy or vine wound near the top (as in the portrait). Wooden mug (in the portrait). Shield: a plain, standard round wooden shield with an iron rim and boss, with no paint, emblem or decoration. Handed a Potion of Healing he found to Broder in Session 2. Spells seen in play: Produce Flame, Create Water, Thunderwave.
+> Shillelagh (quarterstaff), normal state: a gnarled, knotted dark wooden staff roughly his own height, with a curled, hooked top. A sprig of mistletoe (green leaves, white berries) sits at the top, and small shamrocks are pressed into the wood along the shaft. No glow. When he casts shillelagh: the staff glows soft green, with extra bloom, more mistletoe and shamrock, and green vines winding the length of the shaft. Wooden mug (in the portrait). Shield: a plain, standard round wooden shield with an iron rim and boss, with no paint, emblem or decoration. Handed a Potion of Healing he found to Broder in Session 2. Spells seen in play: Produce Flame, Create Water, Thunderwave.
 
 **Distinctive details**
 
@@ -78,7 +79,7 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 
 **Image-generation notes**
 
-> Whenever his neck is visible, the thin diagonal scar across the front of his throat must show; whenever his left forearm is visible, the three claw scars must show. An open neckline or pushed-back sleeve is fine where it suits the scene. In any full-figure or seated scene, include his gnarled shillelagh and his plain, undecorated round wooden shield, held or leaning beside him if he is seated. Moss-green eyes, curly dark hair, freckles, young face. Brown and moss palette. Do not make him bulky or armoured.
+> Whenever his neck is visible, the thin diagonal scar across the front of his throat must show; whenever his left forearm is visible, the three claw scars must show. An open neckline or pushed-back sleeve is fine where it suits the scene. In any full-figure or seated scene, include his shillelagh (mistletoe at the top, shamrocks pressed into the wood; if he is casting shillelagh, add a green glow, extra bloom and vines wound around it) and his plain, undecorated round wooden shield, held or leaning beside him if he is seated. Moss-green eyes, curly dark hair, freckles, young face. Brown and moss palette. Do not make him bulky or armoured.
 
 ## Father Ned
 
