@@ -31,14 +31,21 @@
   h2 { color: #6b1f14; border-bottom: 1px solid #b89b6c; padding-bottom: 4px; margin-top: 1.2em; }
   .tab > h2:first-child { margin-top: 0; }
   blockquote { margin: .3em 0 1em; padding: 0 0 0 14px; border-left: 3px solid #b89b6c; }
-  .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin: 12px 0 20px; }
+  .gallery-wrap { position: relative; margin: 12px 0 20px; }
+  .gallery { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: thin; padding-bottom: 4px; }
+  .gallery figure { flex: 0 0 calc(50% - 7px); scroll-snap-align: start; }
+  .gallery-btn { position: absolute; top: 190px; transform: translateY(-50%); z-index: 2; width: 40px; height: 40px; border-radius: 50%; border: 1px solid #8a6a44; background: rgba(244,234,212,.92); color: #6b1f14; font-size: 22px; line-height: 1; cursor: pointer; box-shadow: 0 1px 6px rgba(0,0,0,.3); }
+  .gallery-btn:hover { background: #fff6e0; }
+  .gallery-btn[hidden] { display: none; }
+  .gallery-btn.prev { left: 8px; }
+  .gallery-btn.next { right: 8px; }
   .gallery figure, .equipment-row figure { margin: 0; text-align: center; }
   .gallery img { display: block; width: 100%; height: 380px; object-fit: cover; object-position: center top; border: 1px solid #8a6a44; box-shadow: 0 2px 8px rgba(0,0,0,.25); }
   .equipment-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin: 8px 0 18px; }
   .equipment-row figure { width: 200px; }
   .equipment-row img { display: block; width: 100%; height: 200px; object-fit: contain; background: #efe1c4; border: 1px solid #8a6a44; }
   figcaption { font-size: 14px; font-style: italic; color: #5a4b32; margin-top: 4px; }
-  @media (max-width: 600px) { .gallery img { height: 300px; } }
+  @media (max-width: 600px) { .gallery img { height: 300px; } .gallery figure { flex-basis: 100%; } .gallery-btn { top: 150px; } }
   p > img { display: block; max-width: 100%; max-height: 560px; margin: 12px auto; border: 1px solid #8a6a44; box-shadow: 0 2px 8px rgba(0,0,0,.25); }
   @media (max-width: 600px) {
     body { font-size: 16px; }
@@ -243,7 +250,7 @@
 </section>
 <section id="morchloch-an-gharda" class="tab">
 <h2>Mórchloch An Gharda</h2>
-<div class="gallery"><figure><a href="images/morchloch-an-gharda.png" target="_blank" rel="noopener"><img src="images/morchloch-an-gharda.png" alt="Portrait of Mórchloch An Gharda" loading="lazy" /></a><figcaption>Portrait of Mórchloch An Gharda</figcaption></figure><figure><a href="images/morchloch-an-gharda-cliff.png" target="_blank" rel="noopener"><img src="images/morchloch-an-gharda-cliff.png" alt="Mórchloch on a clifftop, greataxe over his shoulder" loading="lazy" /></a><figcaption>Mórchloch on a clifftop, greataxe over his shoulder</figcaption></figure></div>
+<div class="gallery-wrap"><div class="gallery"><figure><a href="images/morchloch-an-gharda.png" target="_blank" rel="noopener"><img src="images/morchloch-an-gharda.png" alt="Portrait of Mórchloch An Gharda" loading="lazy" /></a><figcaption>Portrait of Mórchloch An Gharda</figcaption></figure><figure><a href="images/morchloch-an-gharda-cliff.png" target="_blank" rel="noopener"><img src="images/morchloch-an-gharda-cliff.png" alt="Mórchloch on a clifftop, greataxe over his shoulder" loading="lazy" /></a><figcaption>Mórchloch on a clifftop, greataxe over his shoulder</figcaption></figure></div></div>
 <p><strong>Appearance</strong></p>
 <blockquote>
 <p>Goliath, towering over the party. His whole body is living stone: weathered grey rock with moss and heather growing in the cracks. Head and face: a blocky, square, carved-stone head like a weathered statue, with no hair, no beard and no eyebrows; only a few small sprigs of leaves or moss on the crown. Carved Celtic spirals and knotwork on the cheeks and brow, a carved band down the centre of the forehead, and glowing green eyes under a heavy stone brow. The face is a mask-like stone carving, not a human face.</p>
@@ -354,5 +361,39 @@
 
 </section>
 </main>
+<script>
+// Gallery arrows (progressive enhancement): without JS the strip still scrolls/swipes.
+(function () {
+  var wraps = document.querySelectorAll(".gallery-wrap");
+  function setup(wrap) {
+    var g = wrap.querySelector(".gallery");
+    var prev = document.createElement("button"), next = document.createElement("button");
+    prev.className = "gallery-btn prev"; next.className = "gallery-btn next";
+    prev.type = next.type = "button";
+    prev.setAttribute("aria-label", "Previous image"); next.setAttribute("aria-label", "Next image");
+    prev.textContent = "‹"; next.textContent = "›";
+    wrap.appendChild(prev); wrap.appendChild(next);
+    function step() { var f = g.querySelector("figure"); return f ? f.getBoundingClientRect().width + 14 : g.clientWidth; }
+    function update() {
+      var overflow = g.scrollWidth > g.clientWidth + 2;
+      prev.hidden = !overflow || g.scrollLeft < 4;
+      next.hidden = !overflow || g.scrollLeft + g.clientWidth >= g.scrollWidth - 4;
+    }
+    prev.onclick = function () { g.scrollBy({ left: -step() }); };
+    next.onclick = function () { g.scrollBy({ left: step() }); };
+    g.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    window.addEventListener("hashchange", function () { setTimeout(update, 0); });
+    g.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowLeft") prev.onclick(); else if (e.key === "ArrowRight") next.onclick();
+    });
+    g.tabIndex = 0;
+    update();
+    return update;
+  }
+  var updaters = Array.prototype.map.call(wraps, setup);
+  window.addEventListener("load", function () { updaters.forEach(function (u) { u(); }); });
+})();
+</script>
 </body>
 </html>
