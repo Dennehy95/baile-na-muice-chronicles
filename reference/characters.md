@@ -294,6 +294,8 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 
 ![Fear Dearg, the Red Man](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/fear-dearg.png)
 
-> A Fae creature, revealed in the latest chronicle. It arrived with a red mist, appeared unable to be hurt, and popped in and out of the mists.
+> A wicked fae of the red mist. It arrived with a thick red mist that swallowed the forest, appeared unable to be hurt, and popped in and out of the smoke. It cannot be killed, only banished.
 >
-> Appearance: a gaunt, red-skinned figure whose skin looks cracked and veined, with wild black hair, glowing white eyes and a snarling mouth of sharp teeth. A tattered, hooded dark cloak hangs around it. Its long red arms end in black, curved claws, reaching forward. It is always surrounded by dark red mist, with bare black trees behind it.
+> Appearance: a gaunt, crimson-skinned figure whose skin looks cracked and veined, with wild black hair, a grotesque face streaked black and red, sharp pale-yellow glowing eyes rimmed in scarlet, and a snarling, grinning mouth of sharp teeth with a darting tongue. A tattered, hooded dark cloak hangs around it. Its long red hands end in obsidian-black, curved claws. It is always surrounded by dark red mist and smoke, with bare black trees behind it.
+>
+> Behaviour: appears in puffs of dense red smoke, whispers into its victims' ears, then poofs away and re-forms elsewhere. Its whispers make people see their friends as snarling creatures (blue or red, with glowing blue eyes) and turn them on each other. It laughs and taunts, shrugs off wounds and bolts, and says it was in this land long before the holy symbols. Symbols burn into its skin and flame licks at anyone who touches its hands.
