@@ -5,7 +5,7 @@
 *Original portraits and editable character notes for the D&D campaign "The Disappearance of Baile na Muice".*
 
 **Purpose:** use these portraits as the campaign's visual source of truth.
-Appearance and equipment notes are current to the end of Session 2 (December 2026).
+Appearance and equipment notes are current as of December 2026.
 
 **Roster (nine characters):** Broder, Faolán, Father Ned, Hanan, Logan Grimnar, Maeve Silverthorn, Mórchloch An Gharda, Orton Meribald, Torin Mór.
 
@@ -25,7 +25,7 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 
 **Party status**
 
-> Nine characters. Everyone reached Level 2 at the end of Session 2. Maeve was away for Session 2. Orton carries a magical bite that Father Ned could not heal.
+> Nine characters. Orton carries a magical bite that Father Ned could not heal.
 
 **Players**
 
@@ -45,11 +45,11 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 
 **Equipment & weapons**
 
-> Double-headed greataxe with engraved knotwork on the blades and a long dark haft. A handaxe is also carried. Silver heirloom arm ring, shown held in the open palm in the portrait. Wax-sealed scroll naming Dian Cécht, taken from the church records room in Session 2. Potion of Healing (given to him by Faolán).
+> Double-headed greataxe with engraved knotwork on the blades and a long dark haft. A handaxe is also carried. Silver heirloom arm ring, shown held in the open palm in the portrait. Wax-sealed scroll naming Dian Cécht. Potion of Healing.
 
 **Distinctive details**
 
-> Interlaced Nordic/Celtic knotwork tattoo on his left forearm, running up past the elbow toward the bicep. The silver arm ring is described as roughly a thousand years old and matches the emblem on the wax seal of his scroll. Calls on Freya ("Thanks to Freya"). Reached Level 2 at the end of Session 2.
+> Interlaced Nordic/Celtic knotwork tattoo on his left forearm, running up past the elbow toward the bicep. The silver arm ring is described as roughly a thousand years old and matches the emblem on the wax seal of his scroll. Calls on Freya ("Thanks to Freya").
 
 **Image-generation notes**
 
@@ -72,7 +72,7 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 
 **Equipment & weapons**
 
-> Shillelagh (quarterstaff), normal state: a gnarled, knotted dark wooden staff roughly his own height, with a curled, hooked top. A sprig of mistletoe (green leaves, white berries) sits at the top, and small shamrocks are pressed into the wood along the shaft. No glow. When he casts shillelagh: the staff glows soft green, with extra bloom, more mistletoe and shamrock, and green vines winding the length of the shaft. Wooden mug (in the portrait). He usually carries books, calligraphy supplies and herbalism supplies (herb pouch, small tools), worn at his belt or in a satchel. Shield: a plain, standard round wooden shield with an iron rim and boss, with no paint, emblem or decoration. Handed a Potion of Healing he found to Broder in Session 2. Spells seen in play: Produce Flame, Create Water, Thunderwave.
+> Shillelagh (quarterstaff), normal state: a gnarled, knotted dark wooden staff roughly his own height, with a curled, hooked top. A sprig of mistletoe (green leaves, white berries) sits at the top, and small shamrocks are pressed into the wood along the shaft. No glow. When he casts shillelagh: the staff glows soft green, with extra bloom, more mistletoe and shamrock, and green vines winding the length of the shaft. Wooden mug (in the portrait). He usually carries books, calligraphy supplies and herbalism supplies (herb pouch, small tools), worn at his belt or in a satchel. Shield: a plain, standard round wooden shield with an iron rim and boss, with no paint, emblem or decoration. Spells seen in play: Produce Flame, Create Water, Thunderwave.
 
 **Druid magic**
 
@@ -84,7 +84,7 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 
 **Distinctive details**
 
-> Neck scar across the front of the throat (old, healed; picked up in his years in the woods). Three parallel claw scars on the LEFT forearm, from breaking up a fight between a wolf and a huge bear-like creature. A wolf-head clasp on the cloak, dark silvery in colour with a stony sheen and no glowing eyes, and a wooden cross pendant (Faith: Christianity, Pagan). Clawed across the upper arm by a creature at the stables in Session 2.
+> Neck scar across the front of the throat (old, healed; picked up in his years in the woods). Three parallel claw scars on the LEFT forearm, from breaking up a fight between a wolf and a huge bear-like creature. A wolf-head clasp on the cloak, dark silvery in colour with a stony sheen and no glowing eyes, and a wooden cross pendant (Faith: Christianity, Pagan).
 
 **Presence & demeanor**
 
@@ -106,11 +106,11 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 
 > Elaborate heavy plate of darkened steel with intricate golden religious engravings, sacred inscriptions and ornamental filigree: broad pauldrons, reinforced vambraces, heavy greaves and layered plating. It prominently features golden crosses, radiant sunbursts and symmetrical holy motifs of the Order of the Faith (a gold sunburst on the left pauldron). Despite its ceremonial craftsmanship it is visibly worn from years of use, with scratches, dents, tarnished metal, dirt and traces of dried blood.
 >
-> Over the armour he wears an aged ivory-white clerical tabard embroidered with golden crosses and laurel branches (a large cross and laurel on the lower front, smaller crosses on the chest). A heavy, weathered ivory mantle hangs from his shoulders, fastened by an ornate circular golden brooch bearing the symbol of the faith. Dark charcoal fabric and worn brown leather show beneath the armour, with several leather belts and straps securing his gear, and muddy brown leather boots. In Session 2 he also wore a robe, which he wrapped around Orton and later reclaimed, tearing strips from it for bandages.
+> Over the armour he wears an aged ivory-white clerical tabard embroidered with golden crosses and laurel branches (a large cross and laurel on the lower front, smaller crosses on the chest). A heavy, weathered ivory mantle hangs from his shoulders, fastened by an ornate circular golden brooch bearing the symbol of the faith. Dark charcoal fabric and worn brown leather show beneath the armour, with several leather belts and straps securing his gear, and muddy brown leather boots.
 
 **Equipment & weapons**
 
-> **Holy mace:** a heavy, one-handed medieval flanged mace with a long, dark leather-wrapped handle and ornate golden metal fittings. The head is several thick, dark steel flanges reinforced with engraved golden detailing. It is worn, battered and scratched but its religious craftsmanship is still clear; it has real weight and looks capable of crushing armour, not an elegant ceremonial piece. It is both a practical weapon of war and a sacred weapon of his order (used to kill Tiernan in Session 1).
+> **Holy mace:** a heavy, one-handed medieval flanged mace with a long, dark leather-wrapped handle and ornate golden metal fittings. The head is several thick, dark steel flanges reinforced with engraved golden detailing. It is worn, battered and scratched but its religious craftsmanship is still clear; it has real weight and looks capable of crushing armour, not an elegant ceremonial piece. It is both a practical weapon of war and a sacred weapon of his order.
 >
 > **Shield:** a large, elongated medieval heater shield of darkened steel with a reinforced metal border. The centrepiece is an imposing golden cross surrounded by a radiant sunburst, with golden laurel branches rising from the lower part. Heavily weathered, with scratches, impact marks, dents and traces of old blood, but the holy emblem is unmistakable.
 >
@@ -119,8 +119,6 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 **Distinctive details**
 
 > **Holy symbols:** a large golden pendant at his neck, an ornate cross enclosed in a circular radiant emblem; smaller religious symbols engraved in his armour, embroidered into his garments and worked into his jewellery, plus a golden signet ring bearing the Order's insignia. His iconography always follows the same language: golden crosses, radiant sunlight, circular halos and laurel branches. His gear should look consecrated and deeply personal, not merely decorative.
->
-> Left arm slashed by Padraig (4 damage) in Session 1. He earned Inspiration in Session 2 for helping carry Orton.
 
 **Presence & demeanor**
 
@@ -148,11 +146,11 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 
 **Equipment & weapons**
 
-> Shortbow and quiver, plus daggers. Staff of Flowers, found in Órlaith's cottage and attuned in Session 2. Small pouches and tools at the belt.
+> Shortbow and quiver, plus daggers. Staff of Flowers. Small pouches and tools at the belt.
 
 **Distinctive details**
 
-> A small carved bird charm hangs from his belt pouch. Bitten on the arm in Session 1; the wound bled but did not look as severe as others. Reached Level 2 at the end of Session 2.
+> A small carved bird charm hangs from his belt pouch.
 
 **Image-generation notes**
 
@@ -172,11 +170,11 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 
 **Equipment & weapons**
 
-> A well-worn longsword carried at his hip (in the portrait he holds it point-down with both hands on the pommel). A bow, with a quiver of arrows, strapped across his back (a shortbow was used in Session 1). Javelin thrown in Session 2 and left behind.
+> A well-worn longsword carried at his hip (in the portrait he holds it point-down with both hands on the pommel). A bow, with a quiver of arrows, strapped across his back.
 
 **Distinctive details**
 
-> Cross emblem on the cloak and clasp. Dropped his sword on a natural 1 during the inn fight; Orton returned it. Stood between Orton and Father Ned during the night at the chapel. Calls on Divine Favour.
+> Cross emblem on the cloak and clasp. Calls on Divine Favour.
 
 **Presence & demeanor**
 
@@ -218,7 +216,7 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 
 **Distinctive details**
 
-> Moonlit, spectral look: a faint white glow around hair and cloak. She joined mid-adventure in Session 1 during the fight outside Baile na Muice and was away for Session 2.
+> Moonlit, spectral look: a faint white glow around hair and cloak.
 
 **Presence & demeanor**
 
@@ -243,11 +241,11 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 
 **Equipment & weapons**
 
-> Greataxe (not shown in this portrait). A creature-halving swing in Session 2 shows it in use.
+> Greataxe (not shown in this portrait).
 
 **Distinctive details**
 
-> Glowing green runes on the forearms and shoulders, and a triskele spiral medallion on the chest. Pokes things whenever curious, including Cormac and bitten creatures. Barbarian.
+> Glowing green runes on the forearms and shoulders, and a triskele spiral medallion on the chest. Pokes things whenever curious. Barbarian.
 
 **Image-generation notes**
 
@@ -267,11 +265,11 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 
 **Equipment & weapons**
 
-> Longsword and round sunburst shield. Spent every charge of Lay on Hands on himself in Session 2 without healing the bite.
+> Longsword and round sunburst shield.
 
 **Distinctive details**
 
-> Bitten on the shoulder in the Session 1 inn ambush; the wound has turned black and spreads, with fever and unnatural cold. Father Ned wrapped him in a robe and bandaged him with torn strips. He asked to be put down if he turns. Carried to safety by Father Ned and others in Session 2.
+> A bitten shoulder: the wound has turned black and spreads, with fever and unnatural cold, and it is bandaged with torn strips of cloth.
 
 **Image-generation notes**
 
@@ -291,11 +289,11 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 
 **Equipment & weapons**
 
-> Quarterstaff. A small pipe or flute-like item and a blade hang at his belt, with a satchel at the hip. A two-footed flying kick killed a creature in Session 1.
+> Quarterstaff. A small pipe or flute-like item and a blade hang at his belt, with a satchel at the hip.
 
 **Distinctive details**
 
-> Small pendant at the neck. Bitten on the arm in the Session 1 inn ambush (4 damage); the wound later looked sore but not threatening. Reads people's intentions at a glance.
+> Small pendant at the neck. Reads people's intentions at a glance.
 
 **Image-generation notes**
 
