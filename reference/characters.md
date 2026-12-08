@@ -60,10 +60,11 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 ![Portrait of Faolán](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/faolan.png)
 ![Faolán seated by the inn fireplace, shillelagh and shield beside him](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/faolan-inn-fireside.png)
 ![Faolán casting shillelagh: green glow, vines and extra bloom on the staff](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/faolan-casting-shillelagh.png)
+![Faolán casting Thunderwave: pulsing waves of light purple](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/faolan-thunderwave.png)
 
 **Appearance**
 
-> Youthful, lean human man with tousled, dark brown curly hair, light stubble, freckles and a thoughtful, slightly weary expression. Light skin, moss-green eyes. Scars: a thin, pale, healed scar running diagonally across the front of his throat, and three parallel diagonal claw scars, healed pink-red, across his LEFT forearm. Relaxed, observant posture rather than a fighter's stance.
+> Youthful human man, around 25 (he is not sure of his exact age), about 5'10", with a lean build and some muscle. Medium-length, messy, curly dark brown hair; the beard stays as light stubble. Freckles, light skin and moss-green eyes, with a thoughtful, slightly weary expression when he is not smiling. Scars: a thin, pale, healed scar running diagonally across the front of his throat, and three parallel diagonal claw scars, healed pink-red, across his LEFT forearm. Relaxed, observant posture rather than a fighter's stance, quick to smile or laugh.
 
 **Clothing & armour**
 
@@ -71,15 +72,27 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 
 **Equipment & weapons**
 
-> Shillelagh (quarterstaff), normal state: a gnarled, knotted dark wooden staff roughly his own height, with a curled, hooked top. A sprig of mistletoe (green leaves, white berries) sits at the top, and small shamrocks are pressed into the wood along the shaft. No glow. When he casts shillelagh: the staff glows soft green, with extra bloom, more mistletoe and shamrock, and green vines winding the length of the shaft. Wooden mug (in the portrait). Shield: a plain, standard round wooden shield with an iron rim and boss, with no paint, emblem or decoration. Handed a Potion of Healing he found to Broder in Session 2. Spells seen in play: Produce Flame, Create Water, Thunderwave.
+> Shillelagh (quarterstaff), normal state: a gnarled, knotted dark wooden staff roughly his own height, with a curled, hooked top. A sprig of mistletoe (green leaves, white berries) sits at the top, and small shamrocks are pressed into the wood along the shaft. No glow. When he casts shillelagh: the staff glows soft green, with extra bloom, more mistletoe and shamrock, and green vines winding the length of the shaft. Wooden mug (in the portrait). He usually carries books, calligraphy supplies and herbalism supplies (herb pouch, small tools), worn at his belt or in a satchel. Shield: a plain, standard round wooden shield with an iron rim and boss, with no paint, emblem or decoration. Handed a Potion of Healing he found to Broder in Session 2. Spells seen in play: Produce Flame, Create Water, Thunderwave.
+
+**Druid magic**
+
+> **Produce Flame:** a typical ball of light with wisps of flame; when thrown it becomes a small ball of fire.
+>
+> **Thunderwave:** waves of light purple pulsing outward from his open hand (see the Thunderwave image in his gallery).
+>
+> **Shillelagh:** see the staff description above.
 
 **Distinctive details**
 
-> Neck scar across the front of the throat (old, healed; predates the campaign). Three parallel claw scars on the LEFT forearm, from breaking up a fight between a wolf and a huge bear-like creature. Silver wolf-head clasp on the cloak and a wooden cross pendant (Faith: Christianity, Pagan). Clawed across the upper arm by a creature at the stables in Session 2.
+> Neck scar across the front of the throat (old, healed; picked up in his years in the woods). Three parallel claw scars on the LEFT forearm, from breaking up a fight between a wolf and a huge bear-like creature. A wolf-head clasp on the cloak, dark silvery in colour with a stony sheen and no glowing eyes, and a wooden cross pendant (Faith: Christianity, Pagan). Clawed across the upper arm by a creature at the stables in Session 2.
+
+**Presence & demeanor**
+
+> Gentle and extremely trusting, perhaps too much so. Very chatty, and he jumps in to help at the first sign of need. He smiles and laughs easily, but has a solemn side too. He is usually very good with animals, though accidents happen. His scars are simply scars: he has spent a lot of time in the woods and had scraps with various creatures.
 
 **Image-generation notes**
 
-> Whenever his neck is visible, the thin diagonal scar across the front of his throat must show; whenever his left forearm is visible, the three claw scars must show. An open neckline or pushed-back sleeve is fine where it suits the scene. In any full-figure or seated scene, include his shillelagh (mistletoe at the top, shamrocks pressed into the wood; if he is casting shillelagh, add a green glow, extra bloom and vines wound around it) and his plain, undecorated round wooden shield, held or leaning beside him if he is seated. Moss-green eyes, curly dark hair, freckles, young face. Brown and moss palette. Do not make him bulky or armoured.
+> Whenever his neck is visible, the thin diagonal scar across the front of his throat must show; whenever his left forearm is visible, the three claw scars must show. An open neckline or pushed-back sleeve is fine where it suits the scene. In any full-figure or seated scene, include his shillelagh (mistletoe at the top, shamrocks pressed into the wood; if he is casting shillelagh, add a green glow, extra bloom and vines wound around it) and his plain, undecorated round wooden shield, held or leaning beside him if he is seated. Moss-green eyes, medium-length messy curly dark hair, stubble, freckles, young face. Expression usually warm and open, sometimes solemn. Palette: earthy browns, moss green, muted silver and warm firelight. Do not add a spirit wolf or any other spirit to his images unless the scene comes from the story where it appears. Do not make him bulky or armoured.
 
 ## Father Ned
 
