@@ -289,3 +289,11 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 > Unknown rider who covered the party's escape at the east gate.
 >
 > Appears on a pale white horse. Face hidden, reins in one hand, glancing back. Deep voice with something wolf-like in it. His cry stopped the afflicted pack and opened a gap in the road. Identity unknown.
+
+**Fear Dearg (the Red Man)**
+
+![Fear Dearg, the Red Man](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/fear-dearg.png)
+
+> A Fae creature, revealed in the latest chronicle. It arrived with a red mist, appeared unable to be hurt, and popped in and out of the mists.
+>
+> Appearance: a gaunt, red-skinned figure whose skin looks cracked and veined, with wild black hair, glowing white eyes and a snarling mouth of sharp teeth. A tattered, hooded dark cloak hangs around it. Its long red arms end in black, curved claws, reaching forward. It is always surrounded by dark red mist, with bare black trees behind it.
