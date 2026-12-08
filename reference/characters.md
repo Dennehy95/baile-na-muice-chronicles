@@ -151,23 +151,27 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 
 **Appearance**
 
-> Weathered human man with long, dark, grey-streaked hair, a salt-and-pepper beard and a hard, serious stare. Broad, heavily built, with a veteran paladin's presence.
+> Human male, 45 years old, 6 feet tall and about 208 lbs, with a strong, muscular build shaped by decades of military service. Shoulder-length black hair streaked with grey, a rugged beard and piercing steel-grey eyes. Fair skin, weathered and heavily scarred from years of warfare. His face carries a naturally stern expression, with visible age, exhaustion and hardship. He has a quiet, commanding presence.
 
 **Clothing & armour**
 
-> Dark, battered plate and leather harness with a tattered dark cloak bearing a pale cross emblem, fastened with a round cross-stamped clasp. Worn, scuffed and nearly black rather than polished.
+> Dark, weathered steel armour over worn leather clothing, with a heavy, dark cloak. The armour bears numerous scratches, dents and signs of repair from years of combat; it is worn, scuffed and nearly black rather than polished. A simple pale cross adorns the cloak, representing his Christian faith, and the cloak is fastened with a round cross-stamped clasp. Reinforced leather boots, armoured gauntlets and a sturdy leather belt.
 
 **Equipment & weapons**
 
-> Longsword, shown held point-down with both hands on the pommel. Bow and quiver over the shoulder (a shortbow was used in Session 1). Javelin thrown in Session 2 and left behind.
+> A well-worn longsword carried at his hip (in the portrait he holds it point-down with both hands on the pommel). A bow, with a quiver of arrows, strapped across his back (a shortbow was used in Session 1). Javelin thrown in Session 2 and left behind.
 
 **Distinctive details**
 
 > Cross emblem on the cloak and clasp. Dropped his sword on a natural 1 during the inn fight; Orton returned it. Stood between Orton and Father Ned during the night at the chapel. Calls on Divine Favour.
 
+**Presence & demeanor**
+
+> A seasoned medieval warrior rather than a noble or ceremonial knight. Everything he wears is practical, battle-worn and maintained with military discipline. He carries himself with a quiet, commanding presence.
+
 **Image-generation notes**
 
-> Keep the dark, tattered cross cloak and the bow and quiver. Moody, dark background, stern frontal pose. Do not brighten the armour or make him look clean or ceremonial.
+> Keep the dark, weathered cross cloak, the longsword and the bow and quiver on his back. Show the scars, silver-streaked black hair and steel-grey eyes. Moody, dark background, stern frontal pose. Do not brighten the armour or make him look clean or ceremonial.
 
 ## Maeve Silverthorn
 
@@ -175,23 +179,41 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 
 **Appearance**
 
-> High elf woman with pale, luminous skin, pointed ears and long silver-white hair worn in many fine braids with loose strands trailing in the wind. Sharp, composed expression.
+> High elf woman, about 5'7" tall, with a slender yet athletic build shaped by years of travelling through forests and unforgiving wilderness. Exceptionally pale, almost porcelain-like skin, contrasting sharply with striking violet eyes. Long silver-white hair, usually worn in several loose braids with wisps framing her face. Pointed ears visible through her hair, adorned with delicate silver jewellery.
+>
+> There is something unsettlingly ancient about her. She is about 150 years old, yet her face keeps youthful features. Her expression is composed and reserved, and her violet eyes often carry a distant, almost haunted look, as though she is listening to something others cannot hear.
 
 **Clothing & armour**
 
-> Dark, ornate studded leather or scale armour with silver filigree and moon motifs, a deep emerald-green hooded cloak with embroidered edging, and dark gauntlets.
+> Dark, practical clothing suited to forests and wilderness. Fitted black leather ranger armour, reinforced with dark metal detailing and delicate elven engravings. Over it, a deep forest-green cloak embroidered with subtle silver leaf patterns and fastened at the neck with a crescent-moon clasp. Her clothing is decorated with small lunar symbols, for her devotion to the Old Lunar Faith. Dark leather boots and gloves, worn from years of travel. Nothing is extravagant, but everything has an unmistakable elven elegance.
+
+**Lunar sigils**
+
+> Mysterious markings scattered across her skin. In ordinary light they are almost entirely invisible. In moonlight, intricate violet-blue sigils glow across her forehead, cheeks, neck, arms and hands. They resemble crescent moons, celestial symbols and delicate intertwining patterns, and they give off a faint, ethereal glow, as though moonlight were flowing beneath her skin. They are tied to the forgotten moon goddess who dwells in her dreams.
 
 **Equipment & weapons**
 
-> Quiver of arrows on her back, a bow-like weapon in hand and a curved blade at the hip, as drawn. Ranger kit; check her D&D Beyond sheet for confirmed gear.
+> **Crossbow:** an intricately crafted elven crossbow, dark in colour with delicate silver engravings; her preferred weapon at range.
+>
+> **Scimitar:** a curved elven blade at her hip, with an ornate crescent-shaped guard and a dark leather-wrapped handle.
+>
+> Also a quiver of bolts, a travelling pack of wilderness essentials, and a few small personal tokens of her faith.
+
+**Mount**
+
+> A powerful grey-white warhorse with a long, pale mane, in dark leather barding with subtle silver detailing and crescent-moon ornaments. There is a quiet, almost supernatural elegance to the pair when they travel beneath the night sky.
 
 **Distinctive details**
 
-> Moonlit, spectral look: white glow around hair and cloak. The portrait shows her mounted on a pale horse with a ruined castle behind her; no mount has been established in play. She joined mid-adventure in Session 1 during the fight outside Baile na Muice and was away for Session 2.
+> Moonlit, spectral look: a faint white glow around hair and cloak. She joined mid-adventure in Session 1 during the fight outside Baile na Muice and was away for Session 2.
+
+**Presence & demeanor**
+
+> Quiet, observant and compassionate, rarely speaking unless she has something meaningful to say. She does not seek attention or try to intimidate, but something about her presence can make people uneasy. She carries the weight of a forgotten past and a goddess whose whispers follow her into sleep. She is neither consumed by darkness nor untouched by it, walking somewhere between the two, guided by an old faith and a purpose she does not yet fully understand.
 
 **Image-generation notes**
 
-> Keep the silver-white braids, green cloak and moonlit night palette. Elegant and dangerous rather than delicate. Shorter than Faolán, Hanan, Father Ned, Logan and Broder.
+> Keep the silver-white braids, violet eyes, black leather armour, forest-green cloak with the crescent-moon clasp, and a moonlit night palette. Whenever she is in moonlight, show the violet-blue lunar sigils glowing on her face, neck, arms and hands. Elegant and dangerous rather than delicate. Shorter than Faolán, Hanan, Father Ned, Logan and Broder.
 
 ## Mórchloch An Gharda
 
@@ -248,11 +270,11 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 
 **Appearance**
 
-> Goliath monk with grey stone-toned skin, a powerful, lean-muscled frame, short dark hair with a swept top and a full dark beard. Calm, focused expression; reads as a disciplined fighter.
+> A 7'4" goliath monk descended from cloud giants, with weathered stone-grey skin marked with swirling storm-cloud patterns. Powerful, lean-muscled frame, close-cropped dark hair and a full dark beard. Calm, focused expression; reads as a disciplined fighter.
 
 **Clothing & armour**
 
-> Sleeveless ochre-orange tunic, dark green hooded cloak with a ring clasp, wrapped leather bracers and wrist wraps, and a leather satchel or pack. Unarmored.
+> Saffron-ochre monastic tunic, dark wrapped trousers and hide boots, with a moss-green wool cloak (hooded, ring clasp). Wrapped leather bracers and wrist wraps, and a leather satchel or pack. Unarmored.
 
 **Equipment & weapons**
 
@@ -264,7 +286,7 @@ Appearance and equipment notes are current to the end of Session 2 (December 202
 
 **Image-generation notes**
 
-> Monk, not a heavy fighter: keep him unarmored with the quarterstaff. Grey skin, dark beard, ochre tunic and green cloak against misty ruins and heather. Tall and broad, with Mórchloch the largest in the party.
+> Monk, not a heavy fighter: keep him unarmored with the quarterstaff. Stone-grey skin with swirling storm-cloud markings, close-cropped hair, dark beard, saffron-ochre tunic and moss-green cloak against misty ruins and heather. Tall (7'4") and broad, with Mórchloch the largest in the party.
 
 ## Key NPCs
 
