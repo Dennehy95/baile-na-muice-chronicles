@@ -297,6 +297,37 @@
       text-align: left;
     }
 
+    /* Roll boxes (Session 3 onwards): inline under the line by default, in the right margin on wide screens */
+    .roll-box {
+      display: block;
+      width: fit-content;
+      margin: 5px 0 3px 16px;
+      padding: 4px 10px;
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 11.5px;
+      letter-spacing: 0.04em;
+      line-height: 1.4;
+      color: var(--accent-crimson);
+      background: rgba(255, 249, 235, 0.55);
+      border: 1px solid rgba(116, 80, 44, 0.45);
+      border-left: 3px solid var(--accent-bronze);
+      border-radius: 3px;
+    }
+    .roll-box span { display: block; }
+    .roll-box span + span { font-weight: 700; }
+    .has-roll { position: relative; }
+    @media screen and (min-width: 1100px) {
+      body.wide-layout .paper-shell { max-width: 1120px; }
+      body.wide-layout .chronicle-list { margin-right: 200px; }
+      body.wide-layout .roll-box {
+        position: absolute;
+        right: -200px;
+        top: 2px;
+        width: 180px;
+        margin: 0;
+      }
+    }
+
     .chronicle-list > li::before {
       content: "✦";
       display: inline-block;
@@ -874,7 +905,7 @@
     }
   </style>
 </head>
-<body>
+<body class="wide-layout">
   <article class="paper-shell">
     <div class="paper-frame">
       <span class="corner tl" aria-hidden="true">❖</span>
@@ -930,8 +961,8 @@
 <li>They started down the path. <strong>Father Ned</strong> glanced around at each of them in turn. <strong>Faolán</strong> called up a flame in his palm, its glow pushing the shadows back only a little way into the dense woods. Then came footsteps. All around them.</li>
 <li><strong>Logan</strong> spotted two hunched figures lurking between the trees, yet when <strong>Ned</strong> reached out with <em>Detect Evil and Good</em> he sensed nothing at all. <strong>Broder</strong> and <strong>Faolán</strong> marched forward, <strong>Logan</strong> drew his shortbow, and <strong>Broder</strong> called into the dark: <em>"Who's there? Show yourself!"</em></li>
 <li>The answer was a snarl, and the creatures came at them.</li>
-<li><strong>Faolán</strong> hurled his flame. It struck home and set the creature's clothes alight, and screeches echoed through the trees.</li>
-<li><strong>Broder</strong> met it with his greataxe, a savage diagonal stroke that sheared through shoulder and neck and took an arm clean off. It did not stop. Flailing, the creature leapt onto <strong>Broder</strong> and sank its teeth into his neck. With the thing hanging off him, <strong>Broder</strong> roared: <em>"I don't think we could have taken 20 of these after all!"</em><ul class="chronicle-sublist"><li>📷 <em>Image idea: The one-armed creature hanging off Broder's neck as he says, "I don't think we could have taken 20 of these after all!", with a caption below or a speech bubble matching the look and feel.</em></li></ul></li>
+<li class="has-roll"><strong>Faolán</strong> hurled his flame. It struck home and set the creature's clothes alight, and screeches echoed through the trees.<aside class="roll-box"><span>Faolán Ranged Spell Attack 16</span><span>7 Damage</span></aside></li>
+<li><strong>Broder</strong> met it with his greataxe, a savage diagonal stroke that sheared through shoulder and neck and took an arm clean off. It did not stop. Flailing, the creature leapt onto <strong>Broder</strong> and sank its teeth into his neck. With the thing hanging off him, <strong>Broder</strong> bellowed with a mix of laughter and agony: <em>"I don't think we could have taken 20 of these after all!"</em><ul class="chronicle-sublist"><li>📷 <em>Image idea: The one-armed creature hanging off Broder's neck as he says, "I don't think we could have taken 20 of these after all!", with a caption below or a speech bubble matching the look and feel.</em></li></ul></li>
 <li>A second creature closed in fast from the left. <strong>Maeve</strong> marked it with <em>Hunter's Mark</em> and loosed her light crossbow; the bolt buried itself in the right side of its chest and drove the wind out of it, but it sprang straight back, lunged at her and raked her with its claws, breaking her concentration. Meanwhile the one-armed creature let go of <strong>Broder</strong>'s neck and lunged at <strong>Faolán</strong> with its remaining arm, missing.</li>
 <li><strong>Torin</strong> backed away and called down <em>Sacred Flame</em>. It missed and scorched the forest floor, but the light it cast fell on the creature attacking <strong>Maeve</strong>: an almost bald head, and a pale blue glint.</li>
 <li><strong>Orton</strong>, fevered and seeing things in the dark, drew a javelin and hurled it off into the night. He then raised a <em>Shield of Faith</em> over <strong>Maeve</strong>.</li>
