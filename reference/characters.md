@@ -299,6 +299,30 @@ Appearance and equipment notes are current as of December 2026.
 
 > Monk, not a heavy fighter: keep him unarmored with the quarterstaff. Stone-grey skin with swirling storm-cloud markings, close-cropped hair, dark beard, saffron-ochre tunic and moss-green cloak against misty ruins and heather. Tall (7'4") and broad, with Mórchloch the largest in the party.
 
+## Gear Log
+
+> Changes to weapons, clothing and armour, newest first. The character tabs hold each character's full current look; this tab records what changed and when. When a new item's look is settled, it is also added to that character's tab.
+
+### Chronicle 3 (draft)
+
+Rewards from Órlaith for bringing Cormac home:
+
+- **Mórchloch An Gharda:** a pair of gauntlets. He wears them on his fists in the red mist fight. *(Look still to be added.)*
+- **Torin Mór:** new monk wraps. *(Look still to be added.)*
+- **Hanan:** new monk wraps. *(Look still to be added.)*
+- **Faolán:** a new cloak, which grew to fit him as it turned green. *(Look still to be added.)*
+
+### Chronicle 2
+
+- **Broder:** a wax-sealed scroll naming Dian Cécht, taken from the church records room, and a Potion of Healing given to him by Faolán.
+- **Hanan:** the Staff of Flowers, found in Órlaith's cottage and attuned.
+- **Father Ned:** a robe, used to wrap Orton and later reclaimed.
+- **Logan Grimnar:** a javelin, thrown and left behind.
+
+### Chronicle 1
+
+- No changes recorded.
+
 ## Key NPCs
 
 > Details are limited to what has been established in play. Gaps are marked and should be filled as the story reveals more.
