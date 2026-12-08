@@ -235,23 +235,29 @@ Appearance and equipment notes are current as of December 2026.
 
 **Appearance**
 
-> Goliath, towering over the party. His whole body is living stone: weathered grey rock with moss and heather growing in the cracks. Head and face: a blocky, square, carved-stone head like a weathered statue, with no hair, no beard and no eyebrows; only a few small sprigs of leaves or moss on the crown. Carved Celtic spirals and knotwork on the cheeks and brow, a carved band down the centre of the forehead, and glowing green eyes under a heavy stone brow. The face is a mask-like stone carving, not a human face.
+> Goliath, about eight feet tall, a humanoid made entirely of grey granite with a broad, muscular build and enormous hands. Living stone throughout: weathered grey rock with patches of moss growing in the cracks. Head and face: a blocky, square, carved-stone head like a weathered statue, with no hair, no beard and no eyebrows; only a few small sprigs of leaves or moss on the crown. Glowing emerald-green eyes under a heavy stone brow. His body is covered in intricate Celtic knotwork, spirals and mysterious ancient carvings, including on the cheeks and brow. The face is a mask-like stone carving, not a human face.
 
 **Clothing & armour**
 
-> A woven tartan (plaid) wrap and shoulder cloak in dark green and navy blue, with fringed, frayed edges, pinned at the shoulder with a round bronze Celtic brooch and hanging down the front as a sash. It is real woven cloth with a visible check pattern, lightly moss-stained, not a cloak of moss. He also wears a heavy belt with a round bronze boss, and carved Celtic knotwork across his armour plates. Stone-gauntleted forearms.
+> A weathered dark tartan wrap (dark green and navy, real woven cloth with a visible check pattern, fringed and frayed edges, lightly moss-stained) worn around his waist, with simple leather straps and a travelling belt. The rest of him is bare carved stone.
 
 **Equipment & weapons**
 
-> Greataxe (not shown in this portrait).
+> **Greataxe:** an enormous two-handed great axe (isolated look still to be added).
+>
+> **Hand axe:** a small one-handed axe, used in melee and thrown.
 
 **Distinctive details**
 
-> Glowing green runes on the forearms and shoulders, and a triskele spiral medallion on the chest. Pokes things whenever curious. Barbarian.
+> The carvings and markings across his body illuminate (glowing green) when he becomes angry or enters a rage. Pokes things whenever curious. Barbarian.
+
+**Presence & demeanor**
+
+> Despite his intimidating size, Mórchloch is innocent, good-hearted and fiercely loyal. He is not particularly intelligent, takes things very literally and favours straightforward solutions. A little clumsy, but he always means well.
 
 **Image-generation notes**
 
-> Keep him all stone with the moss, the green rune glow and the Celtic spiral motifs. His head is a bare, blocky carved-stone face: never give him hair, a beard or human features. His cloak and wrap must be the dark green and navy tartan with a visible check pattern, not plain moss or a moss cape. Low heroic camera angle against a Celtic high cross and ruined arch. Tallest and broadest in the party along with Torin Mór.
+> Keep him all granite with moss in the cracks, emerald-green glowing eyes and the Celtic knotwork and spirals. His head is a bare, blocky carved-stone face: never give him hair, a beard or human features. His wrap must be the weathered dark green and navy tartan with a visible check pattern, not plain moss. When he is angry or raging, show the carvings glowing. Low heroic camera angle against a Celtic high cross and ruined arch. Tallest and broadest in the party along with Torin Mór.
 
 ## Orton Meribald
 
