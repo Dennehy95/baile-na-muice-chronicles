@@ -210,7 +210,7 @@ Appearance and equipment notes are current as of December 2026.
 >
 > **Scimitar:** a curved elven blade at her hip, with an ornate crescent-shaped guard and a dark leather-wrapped handle.
 >
-> Also a quiver of bolts, a travelling pack of wilderness essentials, and a few small personal tokens of her faith.
+> Also a quiver of bolts, a travelling pack of wilderness essentials, and a few small personal tokens of her faith. Spells seen in play: Cure Wounds.
 
 **Mount**
 
