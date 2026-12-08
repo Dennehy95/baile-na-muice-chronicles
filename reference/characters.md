@@ -389,6 +389,20 @@ Rewards from Órlaith for bringing Cormac home:
 >
 > Appears on a pale white horse. Face hidden, reins in one hand, glancing back. Deep voice with something wolf-like in it. His cry stopped the afflicted pack and opened a gap in the road. Identity unknown.
 
+**The Afflicted (the bitten creatures)**
+
+> The plague victims who attack the party. A bite spreads the affliction, and the pale-horse rider seems able to command them. If nothing else is specified, show them as ordinary townspeople.
+>
+> Look: dead-looking humans with blue skin, bulging dark veins, and bright blue glowing or glinting eyes. Many are bald or nearly bald, with wild, hunched postures, bared teeth and clawed, slashing hands. Bodies are cold on the outside. Fresh bite wounds are common, and bites on the living turn black and spread. Clothes are the victim's own, torn, bloodied or singed.
+>
+> Behaviour: they move in packs, lunge and bite, and keep fighting through wounds that would stop a living person. Some snarl or whimper in a high pitch. Twitching and spasming when hurt.
+>
+> Variants (use when the scene calls for them):
+>
+> - **Townspeople (default):** villagers of Baile na Muice in everyday work clothes, nightclothes or aprons, of any age and build. They are the crowd at the east gate and the creatures in the streets, the inn and the storehouse.
+> - **Mercenaries:** hired fighters turned by the affliction. They keep armour pieces, belts, weapons and travelling gear, torn and bloodied, over the same blue skin and blue eyes.
+> - **Church members:** priests, monks or acolytes in the Order of the Faith's robes (hooded, with the order's symbol), torn and stained, with the same affliction look.
+
 **Fear Dearg (the Red Man)**
 
 ![Fear Dearg, the Red Man](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/fear-dearg.png)
