@@ -72,13 +72,15 @@ Appearance and equipment notes are current as of December 2026.
 
 **Equipment & weapons**
 
-> Shillelagh (quarterstaff), normal state: a gnarled, knotted dark wooden staff roughly his own height, with a curled, hooked top. A sprig of mistletoe (green leaves, white berries) sits at the top, and small shamrocks are pressed into the wood along the shaft. No glow. When he casts shillelagh: the staff glows soft green, with extra bloom, more mistletoe and shamrock, and green vines winding the length of the shaft. Wooden mug (in the portrait). He usually carries books, calligraphy supplies and herbalism supplies (herb pouch, small tools), worn at his belt or in a satchel. Shield: a plain, standard round wooden shield with an iron rim and boss, with no paint, emblem or decoration. Spells seen in play: Produce Flame, Create Water, Thunderwave.
+> Shillelagh (quarterstaff), normal state: a gnarled, knotted dark wooden staff roughly his own height, with a curled, hooked top. A sprig of mistletoe (green leaves, white berries) sits at the top, and small shamrocks are pressed into the wood along the shaft. No glow. When he casts shillelagh: the staff glows soft green, with extra bloom, more mistletoe and shamrock, and green vines winding the length of the shaft. Wooden mug (in the portrait). He usually carries books, calligraphy supplies and herbalism supplies (herb pouch, small tools), worn at his belt or in a satchel. Shield: a plain, standard round wooden shield with an iron rim and boss, with no paint, emblem or decoration. Spells seen in play: Produce Flame, Create Water, Thunderwave, Healing Word.
 
 **Druid magic**
 
 > **Produce Flame:** a typical ball of light with wisps of flame; when thrown it becomes a small ball of fire.
 >
 > **Thunderwave:** waves of light purple pulsing outward from his open hand (see the Thunderwave image in his gallery).
+>
+> **Healing Word:** he simply concentrates and squeaks "Eehhjh", and it seems to work. He isn't sure exactly how; he just knows how to channel it.
 >
 > **Shillelagh:** see the staff description above.
 
@@ -114,7 +116,7 @@ Appearance and equipment notes are current as of December 2026.
 >
 > **Shield:** a large, elongated medieval heater shield of darkened steel with a reinforced metal border. The centrepiece is an imposing golden cross surrounded by a radiant sunburst, with golden laurel branches rising from the lower part. Heavily weathered, with scratches, impact marks, dents and traces of old blood, but the holy emblem is unmistakable.
 >
-> Spells seen in play: Guiding Bolt, Firebolt.
+> Spells seen in play: Guiding Bolt, Firebolt, Healing Word, Detect Evil and Good.
 
 **Distinctive details**
 
@@ -126,7 +128,7 @@ Appearance and equipment notes are current as of December 2026.
 
 **Divine magic**
 
-> When he channels divine magic his holy symbols glow with warm golden-white light, with subtle luminous particles, sacred geometric patterns and radiant halos. It should feel ancient, sacred and powerful, like divine sunlight and not arcane sorcery. Healing is soft, comforting golden light; offensive divine magic (such as Guiding Bolt) is intense radiant light.
+> When he channels divine magic his holy symbols glow with warm golden-white light, with subtle luminous particles, sacred geometric patterns and radiant halos. It should feel ancient, sacred and powerful, like divine sunlight and not arcane sorcery. Healing is soft, comforting golden light; offensive divine magic (such as Guiding Bolt) is intense radiant light. When he casts Healing Word he says calmly, "Heal him" (or "Heal her").
 
 **Image-generation notes**
 
@@ -289,7 +291,7 @@ Appearance and equipment notes are current as of December 2026.
 
 **Equipment & weapons**
 
-> Quarterstaff. A small pipe or flute-like item and a blade hang at his belt, with a satchel at the hip.
+> Quarterstaff. A small pipe or flute-like item and a blade hang at his belt, with a satchel at the hip. Spells seen in play: Sacred Flame, Guidance.
 
 **Distinctive details**
 
@@ -347,9 +349,27 @@ Rewards from Órlaith for bringing Cormac home:
 
 **Fionnuala**
 
-> The local teacher in Baile na Muice.
+> The local teacher in Baile na Muice, Órlaith's teacher, and former owner of the Staff of Flowers. She created a rub against the plague from her own recipe.
 >
-> Appearance not yet established. Reportedly rode toward Baile na gCrann after a breakthrough about the affliction.
+> Long, curly blond hair. She was found lying sweating in bed in a forest cottage, breathing with difficulty, her short-sleeved shirt open a little at the top.
+
+**Brother Cillín**
+
+> A warrior from a Catholic family whose sigil is a cross and a dragonfly. His house near the gate is much like Cormac's.
+>
+> Appearance not yet established.
+
+**Fr. Cathal and Fr. Domhnall**
+
+> Two priests of Ned's order, the Order of the Faith, who fled High Priest Yarnan. They were hooded, with the order's symbol on their robes. Both died in the red mist fight.
+>
+> Further appearance not yet established.
+
+**High Priest Yarnan**
+
+> A charismatic priest of the Order of the Faith, now gone mad. Not yet met.
+>
+> Appearance not yet established.
 
 **Tiernan**
 
