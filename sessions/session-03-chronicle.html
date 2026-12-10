@@ -330,6 +330,11 @@
       }
     }
 
+    /* Session 3+: show scene art in full colour (no sepia wash or vignette overlay) */
+    body.wide-layout .prop-frame img,
+    body.wide-layout .prop-scene .prop-frame img { filter: none !important; }
+    body.wide-layout .prop-scene .prop-frame::after { display: none !important; }
+
     /* Scene gallery (2 across on desktop, 1 on small screens, scroll or use the arrows) */
     .scene-gallery { position: relative; margin: 10px 0 16px; }
     .gallery-track {
