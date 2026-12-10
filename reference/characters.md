@@ -265,23 +265,27 @@ Appearance and equipment notes are current as of December 2026.
 
 **Appearance**
 
-> Dwarf with a thick, braided auburn-red beard and a ruddy face. Short, stocky build, the shortest member of the party.
+> Dwarf, about 4'10" tall, in his mid-thirties, with almond-coloured eyes and a short, stocky build; the shortest member of the party. Copper head hair, slicked back, and a copper beard that is braided and kept neat with three prongs of metal beard beads. His hair and facial hair are neatly groomed and kempt.
 
 **Clothing & armour**
 
-> Chain mail under a cream sunburst-emblem cloak, with a round sunburst shield. A neat, orderly kit.
+> Mail of shiny steel with a hint of pearlescent blue. A light brown cloak fastened with a circular clasp showing a clenched fist in front of a mountain. Light brown under-cloth, with dark brown leather boots, straps, scabbard and jerkin.
 
 **Equipment & weapons**
 
-> Longsword and round sunburst shield.
+> **Longsword:** shiny steel cross-guard and pommel, with a leather-wrapped handle, in a dark brown leather scabbard.
+>
+> **Shield:** deep blue, with a steel fourteen-pointed star at the centre branching out to the shield's edge.
+>
+> He wears the longsword and carries the shield pretty much everywhere he goes.
 
 **Distinctive details**
 
-> A bitten shoulder: the wound has turned black and spreads, with fever and unnatural cold, and it is bandaged with torn strips of cloth.
+> If his shoulder is visible, it carries a bite wound that has turned black and spreads, bandaged with torn strips of cloth.
 
 **Image-generation notes**
 
-> Chain mail and the sunburst cloak and shield, longsword. Show the blackened shoulder bite and bandage strips for current-story images.
+> Keep the copper slicked-back hair, the braided beard with three metal beads, the pearlescent-blue steel mail, the light brown cloak with the fist-and-mountain clasp, and the deep blue shield with its fourteen-pointed steel star (not a sunburst). Longsword with a leather grip. Show the blackened shoulder bite and bandage strips for current-story images.
 
 ## Torin Mór
 
