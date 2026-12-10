@@ -140,23 +140,25 @@ Appearance and equipment notes are current as of December 2026.
 
 **Appearance**
 
-> Middle-aged, wiry human with grey-streaked brown hair, a short grey beard and a lined, calm face. Light, quick build suited to scouting and climbing rafters.
+> Tall, broad human man, around six feet and about 240 pounds, with a solid, muscular build, wide shoulders, sturdy arms and large hands. He stands comfortably with a relaxed posture. He appears to be in his fifties. Olive-toned, weathered skin with lines across the forehead and around deep brown eyes, under thick dark eyebrows, and a calm, watchful expression.
+>
+> Thick, wavy dark brown hair mixed with grey, particularly at the sides, falling loosely around the ears and towards the back of the neck, slightly untidy. A short, full beard and moustache, both streaked with grey, especially around the chin. Prominent nose with a fairly straight bridge and a rounded tip. His mouth is partly hidden by the moustache, the corners resting in a subtle smile. No clearly visible scars or tattoos.
 
 **Clothing & armour**
 
-> Moss-green woollen cloak with a round clasp over a brown tunic, leather belt and belt pouch. No armour (an unarmored Monk).
+> A long brown tunic of thick, rough-looking fabric, with loose sleeves rolled back around the forearms and a lighter-coloured layer visible at the collar, cuffs and hem. A heavy dark brown or moss-green cloak rests over his shoulders, fastened near the chest with a round metal clasp; it hangs almost to his boots, with worn, frayed edges. A wide leather belt with a metal buckle gathers the tunic at the waist, and another leather strap crosses diagonally over his chest. Loose dark brown trousers, strips of material wrapped around the lower legs, and worn brown lace-up boots. Hands and forearms are uncovered. No armour (an unarmored Monk).
 
 **Equipment & weapons**
 
-> Shortbow and quiver, plus daggers. Staff of Flowers. Small pouches and tools at the belt.
+> A curved wooden bow with a dark string and a wrapped grip, held in his left hand. A leather quiver rests over his shoulder, filled with arrows whose wooden shafts and feathered ends show above the rim. A dagger in a leather sheath at his waist, its worn wooden handle clearly visible above the sheath. A small brown leather pouch hangs from the right side of his belt. Staff of Flowers.
 
 **Distinctive details**
 
-> A small carved bird charm hangs from his belt pouch.
+> A cord at the front of his belt holds a small bird-shaped carved charm.
 
 **Image-generation notes**
 
-> Monk; the bow and daggers reflect his scouting habits. Keep him unarmored and light. Woodland setting with a thatched cottage and fence suits the portrait. Do not add heavy armour or a sword.
+> Monk; the bow and dagger reflect his scouting habits. Keep him unarmored, tall and broad but relaxed, with the grey-streaked dark hair and beard and the calm, faintly smiling face. Woodland setting with a thatched cottage and fence suits the portrait. Do not add heavy armour or a sword.
 
 ## Logan Grimnar
 
@@ -231,7 +233,7 @@ Appearance and equipment notes are current as of December 2026.
 ## Mórchloch An Gharda
 
 ![Portrait of Mórchloch An Gharda](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/morchloch-an-gharda.png)
-![Mórchloch on a clifftop, greataxe over his shoulder](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/morchloch-an-gharda-cliff.png)
+![Mórchloch on a clifftop](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/morchloch-an-gharda-cliff.png)
 
 **Appearance**
 
@@ -243,9 +245,7 @@ Appearance and equipment notes are current as of December 2026.
 
 **Equipment & weapons**
 
-> **Greataxe:** an enormous two-handed great axe (isolated look still to be added).
->
-> **Hand axe:** a small one-handed axe, used in melee and thrown.
+> **Weapons:** he carries no weapons. His hands transform into the weapons themselves (a greataxe and a hand axe-style blade, which can be used in melee or thrown). When a weapon forms, show it as part of the carved stone, with the hand fused into the axe. Exact look still to be added.
 
 **Distinctive details**
 
@@ -367,11 +367,11 @@ Rewards from Órlaith for bringing Cormac home:
 
 **Fr. Cathal and Fr. Domhnall**
 
-> Two priests of Ned's order, the Order of the Faith, who fled High Priest Yarnan. They were hooded, with the order's symbol on their robes. Both died in the red mist fight.
+> Two priests of Ned's order, the Order of the Faith, who fled High Priest Yarmon. They were hooded, with the order's symbol on their robes. Both died in the red mist fight.
 >
 > Further appearance not yet established.
 
-**High Priest Yarnan**
+**High Priest Yarmon**
 
 > A charismatic priest of the Order of the Faith, now gone mad. Not yet met.
 >
