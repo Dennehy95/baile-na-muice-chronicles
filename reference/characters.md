@@ -275,7 +275,7 @@ Appearance and equipment notes are current as of December 2026.
 
 > **Longsword:** shiny steel cross-guard and pommel, with a leather-wrapped handle, in a dark brown leather scabbard.
 >
-> **Shield:** deep blue, with a steel fourteen-pointed star at the centre branching out to the shield's edge.
+> **Shield:** a kite-shaped shield with a riveted steel rim, deep blue, with a steel fourteen-pointed star at the centre branching out to the shield's edge.
 >
 > He wears the longsword and carries the shield pretty much everywhere he goes.
 
@@ -285,7 +285,7 @@ Appearance and equipment notes are current as of December 2026.
 
 **Image-generation notes**
 
-> Keep the copper slicked-back hair, the braided beard with three metal beads, the pearlescent-blue steel mail, the light brown cloak with the fist-and-mountain clasp, and the deep blue shield with its fourteen-pointed steel star (not a sunburst). Longsword with a leather grip. Show the blackened shoulder bite and bandage strips for current-story images.
+> Keep the copper slicked-back hair, the braided beard with three metal beads, the pearlescent-blue steel mail, the light brown cloak with the fist-and-mountain clasp, and the deep blue shield with its fourteen-pointed steel star (not a sunburst), cloak trimmed with pale-blue embroidered borders. Longsword with a leather grip. Show the blackened shoulder bite and bandage strips for current-story images.
 
 ## Torin Mór
 
