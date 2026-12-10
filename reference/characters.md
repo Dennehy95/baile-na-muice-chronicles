@@ -262,6 +262,7 @@ Appearance and equipment notes are current as of December 2026.
 ## Orton Meribald
 
 ![Portrait of Orton Meribald](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/orton-meribald.png)
+![Earlier portrait, outdated look (sunburst cloak and shield, auburn beard); the current description and main portrait are canon](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/orton-meribald-original.png)
 
 **Appearance**
 
