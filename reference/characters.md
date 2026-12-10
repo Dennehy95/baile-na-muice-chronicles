@@ -351,7 +351,7 @@ Rewards from Órlaith for bringing Cormac home:
 
 > Wealthy merchant and lord of the large house in Baile na Muice; Órlaith's brother.
 >
-> Fattest, baldest, richest man in town: heavy-set and bald. Found slumped and bitten in his upstairs room and carried out on a repaired cart. His desk held letters naming Cillín. A charred poster reading Cormac's Hut was seen at the burning inn.
+> Fattest, baldest, richest man in town: heavy-set and bald. Found slumped and bitten in his upstairs room and carried out on a repaired cart. His desk held letters naming his brother Cillín. A charred poster reading Cormac's Hut was seen at the burning inn.
 
 **Fionnuala**
 
@@ -359,9 +359,9 @@ Rewards from Órlaith for bringing Cormac home:
 >
 > Long, curly blond hair. She was found lying sweating in bed in a forest cottage, breathing with difficulty, her short-sleeved shirt open a little at the top.
 
-**Brother Cillín**
+**Cillín**
 
-> A warrior from a Catholic family whose sigil is a cross and a dragonfly. His house near the gate is much like Cormac's.
+> Cormac's brother, a warrior from a Catholic family whose sigil is a cross and a dragonfly. His house near the gate is much like Cormac's. He is not a priest.
 >
 > Appearance not yet established.
 
