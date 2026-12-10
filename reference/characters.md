@@ -74,6 +74,10 @@ Appearance and equipment notes are current as of December 2026.
 
 > Shillelagh (quarterstaff), normal state: a gnarled, knotted dark wooden staff roughly his own height, with a curled, hooked top. A sprig of mistletoe (green leaves, white berries) sits at the top, and small shamrocks are pressed into the wood along the shaft. No glow. When he casts shillelagh: the staff glows soft green, with extra bloom, more mistletoe and shamrock, and green vines winding the length of the shaft. Wooden mug (in the portrait). He usually carries books, calligraphy supplies and herbalism supplies (herb pouch, small tools), worn at his belt or in a satchel. Shield: a plain, standard round wooden shield with an iron rim and boss, with no paint, emblem or decoration. Spells seen in play: Produce Flame, Create Water, Thunderwave, Healing Word.
 
+**Equipment snapshot**
+
+![Cloak of Elvenkind](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/equipment/faolan-cloak-of-elvenkind.png)
+
 **Druid magic**
 
 > **Produce Flame:** a typical ball of light with wisps of flame; when thrown it becomes a small ball of fire.
@@ -151,6 +155,10 @@ Appearance and equipment notes are current as of December 2026.
 **Equipment & weapons**
 
 > A curved wooden bow with a dark string and a wrapped grip, held in his left hand. A leather quiver rests over his shoulder, filled with arrows whose wooden shafts and feathered ends show above the rim. A dagger in a leather sheath at his waist, its worn wooden handle clearly visible above the sheath. A small brown leather pouch hangs from the right side of his belt. Staff of Flowers.
+
+**Equipment snapshot**
+
+![Wraps of Unarmed Power](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/equipment/monks-wraps-of-unarmed-power.png)
 
 **Distinctive details**
 
@@ -247,6 +255,10 @@ Appearance and equipment notes are current as of December 2026.
 
 > **Weapons:** he carries no weapons. His hands transform into the weapons themselves (a greataxe and a hand axe-style blade, which can be used in melee or thrown). When a weapon forms, show it as part of the carved stone, with the hand fused into the axe. Exact look still to be added.
 
+**Equipment snapshot**
+
+![Gauntlets of Ogre Power](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/equipment/morchloch-gauntlets-of-ogre-power.png)
+
 **Distinctive details**
 
 > The carvings and markings across his body illuminate (glowing green) when he becomes angry or enters a rage. Pokes things whenever curious. Barbarian.
@@ -304,6 +316,10 @@ Appearance and equipment notes are current as of December 2026.
 
 > Quarterstaff. A small pipe or flute-like item and a blade hang at his belt, with a satchel at the hip. Spells seen in play: Sacred Flame, Guidance.
 
+**Equipment snapshot**
+
+![Wraps of Unarmed Power](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/equipment/monks-wraps-of-unarmed-power.png)
+
 **Distinctive details**
 
 > Small pendant at the neck. Reads people's intentions at a glance.
@@ -320,10 +336,10 @@ Appearance and equipment notes are current as of December 2026.
 
 Rewards from Órlaith for bringing Cormac home:
 
-- **Mórchloch An Gharda:** a pair of gauntlets. He wears them on his fists in the red mist fight. *(Look still to be added.)*
-- **Torin Mór:** new monk wraps. *(Look still to be added.)*
-- **Hanan:** new monk wraps. *(Look still to be added.)*
-- **Faolán:** a new cloak, which grew to fit him as it turned green. *(Look still to be added.)*
+- **Mórchloch An Gharda:** Gauntlets of Ogre Power. He wears them on his fists in the red mist fight.
+- **Torin Mór:** Wraps of Unarmed Power (monk wraps).
+- **Hanan:** Wraps of Unarmed Power (monk wraps).
+- **Faolán:** Cloak of Elvenkind, which grew to fit him as it turned green.
 
 ### Chronicle 2
 
