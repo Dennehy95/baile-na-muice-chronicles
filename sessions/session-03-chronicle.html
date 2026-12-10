@@ -771,6 +771,11 @@
       display: block;
       border: 1px solid rgba(90, 60, 32, 0.5);
     }
+    .lb-nav { position: fixed; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--accent-bronze); background: var(--parchment-light); color: var(--accent-crimson); font-size: 28px; line-height: 1; cursor: pointer; z-index: 1000; }
+    .lb-nav[hidden] { display: none; }
+    .lb-nav:disabled { opacity: 0.3; cursor: default; }
+    .lb-prev { left: 14px; }
+    .lb-next { right: 14px; }
     .lightbox-caption {
       margin-top: 10px;
       font-family: "Cinzel", Georgia, serif;
@@ -1274,23 +1279,53 @@
       <div class="lightbox-caption" id="lightbox-caption"></div>
     </div>
   </div>
+  <button class="lb-nav lb-prev" id="lb-prev" type="button" aria-label="Previous image" hidden>&lsaquo;</button>
+  <button class="lb-nav lb-next" id="lb-next" type="button" aria-label="Next image" hidden>&rsaquo;</button>
 
   <script>
     (function () {
       const lb = document.getElementById("lightbox");
       const lbImg = document.getElementById("lightbox-img");
       const lbCap = document.getElementById("lightbox-caption");
+      const lbPrev = document.getElementById("lb-prev");
+      const lbNext = document.getElementById("lb-next");
+      let lbList = null, lbIdx = 0;
+      const closeLb = () => { lb.classList.remove("open"); lbPrev.hidden = true; lbNext.hidden = true; };
+      const showLb = (el) => {
+        lbImg.src = el.dataset.fullsrc;
+        lbImg.alt = el.dataset.caption;
+        lbCap.textContent = el.dataset.caption;
+        lb.classList.add("open");
+        const multi = !!lbList && lbList.length > 1;
+        lbPrev.hidden = !multi; lbNext.hidden = !multi;
+        if (multi) {
+          lbPrev.disabled = lbIdx === 0;
+          lbNext.disabled = lbIdx === lbList.length - 1;
+          el.scrollIntoView({ block: "nearest", inline: "start" });
+        }
+      };
+      const stepLb = (d) => {
+        if (!lbList) return;
+        const n = lbIdx + d;
+        if (n < 0 || n >= lbList.length) return;
+        lbIdx = n; showLb(lbList[n]);
+      };
       document.querySelectorAll(".portrait-medallion, .chronicle-prop").forEach((el) => {
         el.addEventListener("click", () => {
-          lbImg.src = el.dataset.fullsrc;
-          lbImg.alt = el.dataset.caption;
-          lbCap.textContent = el.dataset.caption;
-          lb.classList.add("open");
+          const track = el.closest(".gallery-track");
+          lbList = track ? [...track.querySelectorAll(".portrait-medallion, .chronicle-prop")] : null;
+          lbIdx = lbList ? lbList.indexOf(el) : 0;
+          showLb(el);
         });
       });
-      lb.addEventListener("click", () => lb.classList.remove("open"));
+      lb.addEventListener("click", closeLb);
+      lbPrev.addEventListener("click", (e) => { e.stopPropagation(); stepLb(-1); });
+      lbNext.addEventListener("click", (e) => { e.stopPropagation(); stepLb(1); });
       document.addEventListener("keydown", (e) => {
-        if (e.key === "Escape") lb.classList.remove("open");
+        if (e.key === "Escape") closeLb();
+        if (!lb.classList.contains("open")) return;
+        if (e.key === "ArrowLeft") stepLb(-1);
+        if (e.key === "ArrowRight") stepLb(1);
       });
       // Margin roll boxes: stop tall boxes overlapping the next one.
       const placeRollBoxes = () => {
