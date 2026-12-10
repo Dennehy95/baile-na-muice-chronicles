@@ -358,9 +358,12 @@ Rewards from Órlaith for bringing Cormac home:
 
 **Órlaith**
 
+![Órlaith, smiling, by candlelight](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/orlaith.png)
+![Órlaith holding out the Wraps of Unarmed Power](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/orlaith-offering-wraps.png)
+
 > Cormac's sister; sheltered in a cottage north of Baile na Muice.
 >
-> Woman in her thirties, pretty but worn with stress, medium-length medium-brown hair, about 5'9". Carries a ladle and a dagger and tests strangers for bites. Told the party about Fionnuala's breakthrough, Baile na gCrann and her brother Cormac, then left for good, telling them to take what they needed.
+> Woman in her thirties, pretty but worn with stress, medium-length medium-brown hair (often worn up in a loose bun), freckled, about 5'9". Wears a dark red-brown woven wool shawl fastened with a round ring brooch over a cream linen blouse with a rope-woven belt. Carries a ladle and a dagger and tests strangers for bites. Told the party about Fionnuala's breakthrough, Baile na gCrann and her brother Cormac, then left for good, telling them to take what they needed.
 
 **Padraig**
 
