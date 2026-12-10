@@ -391,9 +391,11 @@ Rewards from Órlaith for bringing Cormac home:
 
 **Fr. Cathal and Fr. Domhnall**
 
+![Fr. Cathal and Fr. Domhnall when turned (reference for both)](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/priest-turned.png)
+
 > Two priests of Ned's order, the Order of the Faith, who fled High Priest Yarmon. They were hooded, with the order's symbol on their robes. Both died in the red mist fight.
 >
-> Further appearance not yet established.
+> Look when turned (use the image as the reference for both priests): a gaunt, aged man with a grey stubbled beard and a haggard, snarling face, with glowing red eyes, one clawed hand reaching out. A hooded robe of weathered off-white cloth, torn and ragged at the hems and full of small holes, with a red-brown embroidered Celtic-knot band and cross panels down the front, a rope belt, and a large cross pendant on a chain. The red mist and bare red trees surround them. Individual differences between Cathal and Domhnall are not yet established.
 
 **High Priest Yarmon**
 
