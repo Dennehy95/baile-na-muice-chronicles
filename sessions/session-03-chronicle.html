@@ -572,6 +572,21 @@
     content: none;
   }
 
+  .chronicle-list > li.mist-end { list-style: none; height: 0; margin: 0; padding: 0; }
+  .chronicle-list > li.mist-end::before { content: none; }
+  .mist-smoke {
+    position: absolute; left: -100px; right: -100px; pointer-events: none; z-index: 0;
+    mix-blend-mode: multiply; opacity: 0.3;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+    -webkit-mask-image: linear-gradient(transparent, #000 6%, #000 94%, transparent), linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+    -webkit-mask-composite: source-in;
+    mask-image: linear-gradient(transparent, #000 6%, #000 94%, transparent), linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+    mask-composite: intersect;
+    background: radial-gradient(ellipse at 0% 50%, rgba(8,2,2,.8), transparent 50%), radial-gradient(ellipse at 100% 50%, rgba(110,10,6,.75), transparent 50%), var(--mist-noise);
+    background-size: auto, auto, 1000px 1000px;
+  }
+  .chronicle-list.has-mist > li { position: relative; z-index: 1; }
+
   .chronicle-list > li.mist-divider { margin: 26px 0 28px; }
   .mist-band {
     position: relative; height: 56px; overflow: hidden;
@@ -1310,6 +1325,7 @@
 <li>The fight raged on.<ul class="chronicle-sublist"><li><strong>Faolán</strong> rushed back in crying <em>"Protect me! Protect me!"</em> as <strong>Orton</strong> swung at <strong>Logan</strong>, who parried the blow away.</li><li><strong>Mórchloch</strong> went for the <strong>Fear Dearg</strong> and stumbled, falling prone <strong>[NAT 1]</strong>. <strong>Torin</strong>, still seeing a monster, lashed out at him as he went past, but did no harm, and the <strong>Fear Dearg</strong> poofed away.</li><li><strong>Broder</strong> swung at <strong>Ned</strong> for attacking <strong>Logan</strong>, but his fear threw off his aim and he missed with a shout of <em>"Aaaagagghhhh!"</em></li><li>The <strong>Fear Dearg</strong> poofed into view behind <strong>Logan</strong> in the smoke, taunting and laughing, but <strong>Logan</strong> held firm against it. <strong>Maeve</strong> loosed a shot to draw its attention, and missed.</li><li><strong>Torin</strong> shook off the creature's hold. <strong>Mórchloch</strong> looked like himself again, and <strong>Torin</strong> was left confused about why he had attacked him. He moved between <strong>Faolán</strong> and the <strong>Fear Dearg</strong> and asked <strong>Faolán</strong> what he needed. <em>"Protect me, buy me time!"</em> So <strong>Torin</strong> charged the <strong>Fear Dearg</strong>, which poofed and shifted away into the smoke.</li><li><strong>Ned</strong> still could not shake the vision of <strong>Logan</strong> as a creature. He swung his mace with a nonlethal blow, hoping to knock <strong>Logan</strong> out and heal him later, but missed and stepped back. <strong>Hanan</strong> tried to keep the party from attacking one another.</li><li><strong>Faolán</strong> rushed to the centre and began to chant. The red mist began to fade, and through it came a clearer view of the <strong>Fear Dearg</strong>, looking right at <strong>Faolán</strong> and smiling.</li><li><strong>Logan</strong> grabbed <strong>Ned</strong> and held him fast. To <strong>Ned</strong>, all he could hear were snarls, drooling and groans, and he shrieked at the thing holding him. <strong>Hanan</strong> went at the <strong>Fear Dearg</strong>, which poofed away into the mist, while <strong>Logan</strong> tried and failed to choke <strong>Ned</strong> out.</li><li>Still under the creature's sway and spooked by <strong>Logan</strong>, <strong>Orton</strong> tackled him <strong>[NAT 1]</strong>, and the pair became a wriggling, rolling grappling dogpile on the forest floor. <strong>Mórchloch</strong> charged as close to the <strong>Fear Dearg</strong> as he could get.</li><li><strong>Broder</strong>, still frightened, called out to tie up the aggressive ones.</li><li><strong>Maeve</strong> moved between the <strong>Fear Dearg</strong> and <strong>Faolán</strong> and put a crossbow bolt into its chest. It looked down at the bolt, grinned, laughed, and poofed back toward <strong>Mórchloch</strong>.</li><li><strong>Torin</strong> ran at the <strong>Fear Dearg</strong> and slapped it. As their hands connected it grabbed his hands. <em>"I was in this land long before these symbols."</em> A symbol burned into its skin and flame licked at <strong>Torin</strong>'s hand, and the two of them shifted away together through the mist. <strong>Torin</strong> followed with a <em>Flurry of Blows</em>, slapping its head sideways; it only grinned, its tongue darting, and laughed.</li><li>📷 <em>Image idea: Torin slapping the Fear Dearg as their hands connect, symbols burning and licking, and the Fear Dearg grinning with a darting tongue and laughing.</em></li><li><strong>Ned</strong>, still seeing a monster, struggled against <strong>Logan</strong>'s grip and slipped free.</li><li>The <strong>Fear Dearg</strong> tried to break <strong>Torin</strong>, but <strong>Torin</strong> slapped it away <strong>[NAT 20]</strong> and it misted off. <strong>Hanan</strong> ran up and tried a two-handed swipe that missed. Arms wrapped around him from behind and whispered, and now <strong>Hanan</strong> saw <strong>Faolán</strong> as a creature: shrivelled, bald and blue-eyed.</li><li><strong>Faolán</strong> held his concentration as the beam of his spell reached out toward the <strong>Fear Dearg</strong> beside <strong>Mórchloch</strong>. The <strong>Fear Dearg</strong> realised it had been playing with its dinner for too long, and the red mist began to lift.</li></ul></li>
 <li><em>"How do you know these words?"</em> the <strong>Fear Dearg</strong> asked. <strong>Faolán</strong> simply threw back his head and howled like a wolf: <em>"Awooooooo!"</em></li>
 <li>Before it disintegrated into red mist, the creature left him a warning: <em>"That thing on your shoulder is not the friend you think."</em></li>
+<li class="mist-end" aria-hidden="true"></li>
 <li>The mist cleared, and everyone came back to their senses, leaving <strong>Logan</strong> and <strong>Orton</strong> wondering why they were wrapped up together on the ground.</li>
   </ul>
             
@@ -1400,6 +1416,27 @@
         if (e.key === "ArrowLeft") stepLb(-1);
         if (e.key === "ArrowRight") stepLb(1);
       });
+      // Red mist smoke: from the mist divider to the mist-end marker.
+      const placeMist = () => {
+        document.querySelectorAll(".mist-smoke").forEach((n) => n.remove());
+        document.querySelectorAll(".chronicle-list").forEach((ul) => {
+          const start = ul.querySelector(".mist-divider");
+          const end = ul.querySelector(".mist-end");
+          if (!start || !end) return;
+          ul.classList.add("has-mist");
+          ul.style.position = "relative";
+          const top = start.offsetTop + start.offsetHeight / 2;
+          const o = document.createElement("div");
+          o.className = "mist-smoke";
+          o.style.top = top + "px";
+          o.style.height = Math.max(0, end.offsetTop - top) + "px";
+          o.style.setProperty("--mist-noise", 'url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27800%27%3E%3Cfilter%20id%3D%27f%27%20x%3D%270%27%20y%3D%270%27%20width%3D%27100%25%27%20height%3D%27100%25%27%3E%3CfeTurbulence%20type%3D%27fractalNoise%27%20baseFrequency%3D%270.004%200.008%27%20numOctaves%3D%273%27%20seed%3D%275%27%20stitchTiles%3D%27stitch%27%2F%3E%3CfeColorMatrix%20type%3D%27matrix%27%20values%3D%270%200%200%200%200.40%20%200%200%200%200%200.02%20%200%200%200%200%200.015%20%200%200%200%203.0%20-1.14%27%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%27100%25%27%20height%3D%27100%25%27%20filter%3D%27url%28%23f%29%27%2F%3E%3C%2Fsvg%3E")');
+          ul.prepend(o);
+        });
+      };
+      window.addEventListener("load", placeMist);
+      window.addEventListener("resize", placeMist);
+      placeMist();
       // Margin roll boxes: stop tall boxes overlapping the next one.
       const placeRollBoxes = () => {
         const boxes = [...document.querySelectorAll(".roll-box")];
