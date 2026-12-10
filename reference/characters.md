@@ -68,7 +68,7 @@ Appearance and equipment notes are current as of December 2026.
 
 **Clothing & armour**
 
-> Rough brown woollen robe with a heavy, hooded brown-green cloak edged in Celtic knotwork trim, patched and frayed at the hems. Leather strap across the chest. Leather armour and a shield (AC 15).
+> Rough brown woollen robe, with the Cloak of Elvenkind worn over it (green; see the equipment snapshot below). Leather strap across the chest. Leather armour and a shield (AC 15).
 
 **Equipment & weapons**
 
@@ -76,7 +76,7 @@ Appearance and equipment notes are current as of December 2026.
 
 **Equipment snapshot**
 
-![Cloak of Elvenkind](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/equipment/faolan-cloak-of-elvenkind.png)
+![Cloak of Elvenkind (worn)](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/equipment/faolan-cloak-of-elvenkind.png)
 
 **Druid magic**
 
@@ -150,7 +150,7 @@ Appearance and equipment notes are current as of December 2026.
 
 **Clothing & armour**
 
-> A long brown tunic of thick, rough-looking fabric, with loose sleeves rolled back around the forearms and a lighter-coloured layer visible at the collar, cuffs and hem. A heavy dark brown or moss-green cloak rests over his shoulders, fastened near the chest with a round metal clasp; it hangs almost to his boots, with worn, frayed edges. A wide leather belt with a metal buckle gathers the tunic at the waist, and another leather strap crosses diagonally over his chest. Loose dark brown trousers, strips of material wrapped around the lower legs, and worn brown lace-up boots. Hands and forearms are uncovered. No armour (an unarmored Monk).
+> A long brown tunic of thick, rough-looking fabric, with loose sleeves rolled back around the forearms and a lighter-coloured layer visible at the collar, cuffs and hem. A heavy dark brown or moss-green cloak rests over his shoulders, fastened near the chest with a round metal clasp; it hangs almost to his boots, with worn, frayed edges. A wide leather belt with a metal buckle gathers the tunic at the waist, and another leather strap crosses diagonally over his chest. Loose dark brown trousers, strips of material wrapped around the lower legs, and worn brown lace-up boots. He wears the Wraps of Unarmed Power on his hands and forearms (see the equipment snapshot below). No armour (an unarmored Monk).
 
 **Equipment & weapons**
 
@@ -249,7 +249,7 @@ Appearance and equipment notes are current as of December 2026.
 
 **Clothing & armour**
 
-> A weathered dark tartan wrap (dark green and navy, real woven cloth with a visible check pattern, fringed and frayed edges, lightly moss-stained) worn around his waist, with simple leather straps and a travelling belt. The rest of him is bare carved stone.
+> A weathered dark tartan wrap (dark green and navy, real woven cloth with a visible check pattern, fringed and frayed edges, lightly moss-stained) worn around his waist, with simple leather straps and a travelling belt. He wears the Gauntlets of Ogre Power on his fists (see the equipment snapshot below). The rest of him is bare carved stone.
 
 **Equipment & weapons**
 
@@ -310,7 +310,7 @@ Appearance and equipment notes are current as of December 2026.
 
 **Clothing & armour**
 
-> Saffron-ochre monastic tunic, dark wrapped trousers and hide boots, with a moss-green wool cloak (hooded, ring clasp). Wrapped leather bracers and wrist wraps, and a leather satchel or pack. Unarmored.
+> Saffron-ochre monastic tunic, dark wrapped trousers and hide boots, with a moss-green wool cloak (hooded, ring clasp). Wrapped leather bracers, and the Wraps of Unarmed Power worn on his hands and wrists (see the equipment snapshot below), plus a leather satchel or pack. Unarmored.
 
 **Equipment & weapons**
 
@@ -336,10 +336,10 @@ Appearance and equipment notes are current as of December 2026.
 
 Rewards from Órlaith for bringing Cormac home:
 
-- **Mórchloch An Gharda:** Gauntlets of Ogre Power. He wears them on his fists in the red mist fight.
-- **Torin Mór:** Wraps of Unarmed Power (monk wraps).
-- **Hanan:** Wraps of Unarmed Power (monk wraps).
-- **Faolán:** Cloak of Elvenkind, which grew to fit him as it turned green.
+- **Mórchloch An Gharda:** Gauntlets of Ogre Power, now worn.
+- **Torin Mór:** Wraps of Unarmed Power (monk wraps), now worn. He and Hanan each received a pair.
+- **Hanan:** Wraps of Unarmed Power (monk wraps), now worn.
+- **Faolán:** Cloak of Elvenkind, now worn; it grew to fit him as it turned green.
 
 ### Chronicle 2
 
