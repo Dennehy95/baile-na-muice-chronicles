@@ -332,7 +332,7 @@ Appearance and equipment notes are current as of December 2026.
 
 > Changes to weapons, clothing and armour, newest first. The character tabs hold each character's full current look; this tab records what changed and when. When a new item's look is settled, it is also added to that character's tab.
 
-### Chronicle 3 (draft)
+### Chronicle 3
 
 Rewards from Órlaith for bringing Cormac home:
 
@@ -381,7 +381,7 @@ Rewards from Órlaith for bringing Cormac home:
 
 > The local teacher in Baile na Muice, Órlaith's teacher, and former owner of the Staff of Flowers. She created a rub against the plague from her own recipe.
 >
-> Long, curly blond hair. She was found lying sweating in bed in a forest cottage, breathing with difficulty, her short-sleeved shirt open a little at the top.
+> Tall and athletic, with long, curly blond hair. She was found lying sweating in bed in a forest cottage, breathing with difficulty, her short-sleeved shirt open a little at the top.
 
 **Cillín**
 
