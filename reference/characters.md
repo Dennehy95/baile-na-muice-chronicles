@@ -339,7 +339,7 @@ Rewards from Órlaith for bringing Cormac home:
 - **Mórchloch An Gharda:** Gauntlets of Ogre Power, now worn.
 - **Torin Mór:** Wraps of Unarmed Power (monk wraps), now worn. He and Hanan each received a pair.
 - **Hanan:** Wraps of Unarmed Power (monk wraps), now worn.
-- **Faolán:** Cloak of Elvenkind, now worn; it grew to fit him as it turned green.
+- **Faolán:** Cloak of Elvenkind, now worn; it was Órlaith's own cloak, plain and nondescript on her, but it magically transformed in his hands, growing to fit him as it turned green and leafy, far more woodland in look.
 
 ### Chronicle 2
 
