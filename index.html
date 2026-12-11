@@ -89,6 +89,28 @@
       flex-direction: column;
       gap: 12px;
     }
+    .session-pager {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      margin: -12px 0 28px;
+    }
+    .session-pager button {
+      font: inherit;
+      font-size: 1.3rem;
+      line-height: 1;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      cursor: pointer;
+      color: #6a1f18;
+      background: rgba(251, 243, 224, 0.85);
+      border: 1px solid rgba(139, 101, 60, 0.6);
+    }
+    .session-pager button:disabled { opacity: 0.35; cursor: default; }
+    .session-pager .pager-label { color: #6a1f18; font-size: 0.95rem; min-width: 90px; text-align: center; }
+    .session-card[hidden] { display: none; }
     .session-card {
       display: flex;
       align-items: center;
@@ -239,7 +261,23 @@
           <a class="btn btn-secondary" href="sessions/session-02-chronicle.pdf">PDF</a>
         </div>
       </li>
+
+      <li class="session-card">
+        <div class="session-info">
+          <span class="session-tag">Session 3</span>
+          <a class="session-link" href="sessions/session-03-chronicle.html">Session 3 Chronicle</a>
+        </div>
+        <div class="session-actions">
+          <a class="btn btn-primary" href="sessions/session-03-chronicle.html">Read Parchment</a>
+          <a class="btn btn-secondary" href="sessions/session-03-chronicle.pdf">PDF</a>
+        </div>
+      </li>
         </ul>
+        <div class="session-pager" id="session-pager">
+          <button type="button" id="pager-prev" aria-label="Earlier chronicles">&#8592;</button>
+          <span class="pager-label" id="pager-label"></span>
+          <button type="button" id="pager-next" aria-label="Later chronicles">&#8594;</button>
+        </div>
       </section>
       <section>
         <h2 class="section-label">❖ &nbsp; Party Portraits &nbsp; ❖</h2>
@@ -327,6 +365,24 @@
     </div>
   </div>
   <script>
+    (function () {
+      const cards = Array.from(document.querySelectorAll(".session-card"));
+      const perPage = 3;
+      const pages = Math.max(1, Math.ceil(cards.length / perPage));
+      let page = pages;
+      const prev = document.getElementById("pager-prev");
+      const next = document.getElementById("pager-next");
+      const label = document.getElementById("pager-label");
+      function show() {
+        cards.forEach((c, i) => { c.hidden = Math.floor(i / perPage) + 1 !== page; });
+        prev.disabled = page <= 1;
+        next.disabled = page >= pages;
+        label.textContent = "Page " + page + " of " + pages;
+      }
+      prev.addEventListener("click", () => { if (page > 1) { page--; show(); } });
+      next.addEventListener("click", () => { if (page < pages) { page++; show(); } });
+      show();
+    })();
     (function () {
       const lb = document.getElementById("lightbox");
       const lbImg = document.getElementById("lightbox-img");
