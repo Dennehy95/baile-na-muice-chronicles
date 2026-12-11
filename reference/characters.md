@@ -241,7 +241,7 @@ Appearance and equipment notes are current as of December 2026.
 ## Mórchloch An Gharda
 
 ![Portrait of Mórchloch An Gharda](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/morchloch-an-gharda.png)
-![Mórchloch on a clifftop](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/morchloch-an-gharda-cliff.png)
+![Mórchloch with his arm transformed into a greataxe](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/morchloch-an-gharda-axe-arm.jpg)
 
 **Appearance**
 
