@@ -1,0 +1,1318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Session 4 Chronicle · The Disappearance of Baile na Muice</title>
+  <meta property="og:title" content="Session 4 Chronicle · The Disappearance of Baile na Muice" />
+  <meta property="og:description" content="D&amp;D Campaign Chronicle for The Disappearance of Baile na Muice: interactive parchment edition with character portraits and ink sketches." />
+  <meta property="og:type" content="article" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --parchment-light: #f4e8d1;
+      --parchment-mid: #ead8b8;
+      --parchment-edge: #d8be94;
+      --ink-dark: #140b05;
+      --ink-body: #1d1209;
+      --ink-muted: #523b26;
+      --accent-crimson: #6a1f18;
+      --accent-bronze: #7f5a33;
+      --rule-line: rgba(107, 74, 43, 0.38);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: #3a2d22;
+      color: var(--ink-body);
+      font-family: "EB Garamond", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+      font-size: 18.5px;
+      font-weight: 500;
+      line-height: 1.56;
+      -webkit-font-smoothing: antialiased;
+      print-color-adjust: exact;
+      -webkit-print-color-adjust: exact;
+    }
+
+    /* Subtle paper-grain SVG noise overlay */
+    .paper-shell {
+      position: relative;
+      max-width: 880px;
+      margin: 28px auto 44px;
+      padding: 46px 54px 52px;
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(255, 249, 235, 0.55) 0%, transparent 62%),
+        radial-gradient(ellipse at 0% 50%, rgba(168, 128, 79, 0.22) 0%, transparent 45%),
+        radial-gradient(ellipse at 100% 50%, rgba(168, 128, 79, 0.22) 0%, transparent 45%),
+        radial-gradient(ellipse at 50% 100%, rgba(154, 112, 65, 0.28) 0%, transparent 55%),
+        linear-gradient(180deg, var(--parchment-light) 0%, var(--parchment-mid) 52%, #e6d1ac 100%);
+      box-shadow:
+        0 20px 55px rgba(0, 0, 0, 0.55),
+        inset 0 0 65px rgba(133, 94, 52, 0.26),
+        inset 0 0 12px rgba(96, 63, 32, 0.22);
+      border: 1px solid #b8986b;
+      border-radius: 3px;
+      overflow: hidden;
+    }
+
+    /* Delicate fibrous paper texture via inline SVG filter */
+    .paper-shell::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.24;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='280'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0.25'/%3E%3C/filter%3E%3Crect width='280' height='280' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
+      mix-blend-mode: multiply;
+      z-index: 0;
+    }
+
+    /* Inner double-ruled antique parchment border */
+    .paper-frame {
+      position: relative;
+      z-index: 2;
+      border: 1.5px solid rgba(116, 80, 44, 0.45);
+      outline: 1px solid rgba(116, 80, 44, 0.24);
+      outline-offset: 5px;
+      padding: 28px 34px 30px;
+    }
+
+    .corner {
+      position: absolute;
+      font-size: 16px;
+      color: rgba(116, 80, 44, 0.65);
+      line-height: 1;
+      user-select: none;
+    }
+    .corner.tl { top: 4px; left: 7px; }
+    .corner.tr { top: 4px; right: 7px; }
+    .corner.bl { bottom: 4px; left: 7px; }
+    .corner.br { bottom: 4px; right: 7px; }
+
+    /* Header */
+    .chronicle-header {
+      position: relative;
+      text-align: center;
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+      border-bottom: 1.5px solid var(--rule-line);
+    }
+
+    .campaign-kicker {
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 11px;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--accent-bronze);
+      margin-bottom: 6px;
+    }
+
+    .chronicle-header h1 {
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--accent-crimson);
+      margin: 0;
+      text-shadow: 0 1px 0 rgba(255, 248, 232, 0.7);
+    }
+
+    .header-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 10px;
+      color: var(--accent-bronze);
+      font-size: 13px;
+    }
+    .header-divider::before,
+    .header-divider::after {
+      content: "";
+      width: 90px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--accent-bronze), transparent);
+    }
+
+    /* Cast & Party Ledger */
+    .cast-ledger {
+      position: relative;
+      z-index: 2;
+      background: rgba(251, 243, 224, 0.52);
+      border: 1px solid rgba(139, 101, 60, 0.35);
+      border-radius: 3px;
+      padding: 14px 20px 14px;
+      margin-bottom: 24px;
+      box-shadow: inset 0 0 18px rgba(139, 101, 60, 0.1);
+    }
+
+    .ledger-header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .ledger-header h2 {
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-crimson);
+      margin: 0;
+    }
+    .ledger-header .ornament {
+      color: var(--accent-bronze);
+      font-size: 12px;
+    }
+
+    .cast-grid {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 4px 22px;
+      font-size: 14.5px;
+      line-height: 1.42;
+    }
+
+    .cast-grid li {
+      position: relative;
+      padding-left: 14px;
+    }
+    .cast-grid li.cast-away {
+      opacity: 0.42;
+      font-style: italic;
+    }
+    .cast-grid li::before {
+      content: "▪";
+      position: absolute;
+      left: 0;
+      color: var(--accent-bronze);
+      font-size: 11px;
+      top: 1px;
+    }
+
+    .npc-ledger {
+      margin-top: 24px;
+      margin-bottom: 12px;
+      font-size: 14.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .npc-block {
+      margin-top: 10px;
+      padding-top: 8px;
+      border-top: 1px dashed rgba(139, 101, 60, 0.35);
+      font-size: 14.5px;
+    }
+    .npc-label {
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 11px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 4px;
+    }
+    .npc-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .npc-list li {
+      padding-left: 14px;
+      position: relative;
+      margin-bottom: 2px;
+    }
+    .npc-list li::before {
+      content: "◦";
+      position: absolute;
+      left: 0;
+      color: var(--accent-bronze);
+    }
+
+    /* Story Sections */
+    .story-section {
+      position: relative;
+      padding: 8px 0 10px;
+      margin-bottom: 4px;
+    }
+
+    .section-inner {
+      position: relative;
+      z-index: 2;
+    }
+
+    .section-heading {
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--accent-crimson);
+      letter-spacing: 0.04em;
+      margin: 0 0 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+
+    .heading-flourish {
+      color: var(--accent-bronze);
+      font-size: 17px;
+      font-weight: 400;
+    }
+
+    .section-body::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+
+    .chronicle-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .chronicle-list > li {
+      position: relative;
+      padding-left: 0;
+      margin-bottom: 10px;
+      text-align: left;
+    }
+
+    /* Roll boxes (Session 3 onwards): inline under the line by default, in the right margin on wide screens */
+    .roll-box {
+      display: block;
+      width: fit-content;
+      margin: 6px auto 4px;
+      text-align: center;
+      padding: 4px 10px;
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 11.5px;
+      letter-spacing: 0.04em;
+      line-height: 1.4;
+      color: var(--accent-crimson);
+      background: rgba(255, 249, 235, 0.55);
+      border: 1px solid rgba(116, 80, 44, 0.45);
+      border-left: 3px solid var(--accent-bronze);
+      border-radius: 3px;
+    }
+    .roll-box span { display: block; }
+    .roll-box .roll-dmg { font-weight: 700; }
+    .roll-box .roll-div {
+      margin: 4px 0 3px;
+      border-top: 1px dotted rgba(116, 80, 44, 0.5);
+    }
+    .roll-box .roll-dmg + span:not(.roll-dmg):not(.roll-div) {
+      margin-top: 4px;
+      padding-top: 3px;
+      border-top: 1px dotted rgba(116, 80, 44, 0.5);
+    }
+    .has-roll { position: relative; }
+    @media screen and (min-width: 1100px) {
+      body.wide-layout .paper-shell { max-width: 1120px; }
+      body.wide-layout .chronicle-list { margin-right: 200px; }
+      body.wide-layout .roll-box {
+        position: absolute;
+        right: -200px;
+        top: 2px;
+        width: 180px;
+        margin: 0;
+        text-align: left;
+      }
+    }
+
+    /* Session 3+: show scene art in full colour (no sepia wash or vignette overlay) */
+    body.wide-layout .prop-frame img,
+    body.wide-layout .prop-scene .prop-frame img { filter: none !important; }
+    body.wide-layout .prop-scene .prop-frame::after { display: none !important; }
+
+    /* Scene gallery (2 across on desktop, 1 on small screens, scroll or use the arrows) */
+    .scene-gallery { position: relative; margin: 10px 0 16px; }
+    .gallery-track {
+      display: flex;
+      gap: 14px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      scrollbar-width: none;
+      padding: 8px 4px 10px;
+    }
+    .gallery-track::-webkit-scrollbar { display: none; }
+    .scene-gallery .gallery-item {
+      flex: 0 0 calc(50% - 7px) !important;
+      max-width: none !important;
+      min-width: 0;
+      margin: 0;
+      scroll-snap-align: start;
+    }
+    .gallery-item .prop-title { font-size: 11.5px; }
+    .scene-gallery.single { max-width: 680px; margin-left: auto; margin-right: auto; }
+    .scene-gallery.single .gallery-item .prop-title { font-size: 13px; }
+    .gallery-nav {
+      position: absolute;
+      top: 38%;
+      z-index: 3;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(115, 79, 44, 0.8);
+      background: rgba(244, 232, 209, 0.95);
+      color: var(--accent-crimson);
+      font-size: 22px;
+      line-height: 1;
+      cursor: pointer;
+      box-shadow: 0 2px 8px rgba(42, 26, 13, 0.35);
+    }
+    .gallery-prev { left: -14px; }
+    .gallery-next { right: -14px; }
+    .gallery-nav:disabled { opacity: 0.3; cursor: default; }
+    .scene-gallery.single .gallery-item { flex-basis: 100% !important; }
+    @media screen and (max-width: 680px) {
+      .scene-gallery .gallery-item { flex-basis: 100% !important; }
+      .gallery-prev { left: 2px; }
+      .gallery-next { right: 2px; }
+    }
+    @media print {
+      .gallery-track { flex-wrap: wrap; overflow: visible; }
+      .scene-gallery .gallery-item { flex-basis: calc(50% - 7px) !important; }
+      .scene-gallery.single .gallery-item { flex-basis: calc(50% - 7px) !important; }
+      .gallery-nav { display: none; }
+    }
+
+    .chronicle-list > li::before {
+      content: "✦";
+      display: inline-block;
+      margin-right: 7px;
+      font-size: 9px;
+      color: var(--accent-bronze);
+      vertical-align: 1.5px;
+    }
+
+    .chronicle-list strong {
+      color: var(--ink-dark);
+      font-weight: 700;
+    }
+
+    .chronicle-list em {
+      color: #361e10;
+    }
+
+    /* Centered Sepia Vignette Sketches Between Sections (no text overlap) */
+    .section-vignette {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 6px 0 14px;
+      padding: 4px 0;
+      break-inside: avoid;
+      page-break-inside: avoid;
+      position: relative;
+      z-index: 2;
+    }
+
+    .vignette-sketch {
+      display: block;
+      width: 320px;
+      max-width: 78%;
+      height: auto;
+      opacity: 0.82;
+    }
+
+    .vignette-sketch.vignette-prop-photo {
+      width: 280px;
+      opacity: 0.9;
+      border: 1px solid rgba(115, 79, 44, 0.35);
+      box-shadow: 0 6px 18px rgba(42, 26, 13, 0.18);
+      border-radius: 2px;
+    }
+
+    .chronicle-prop {
+      position: relative;
+      margin: 8px auto;
+      padding: 10px 10px 11px;
+      background: linear-gradient(180deg, #f8efd9 0%, #ead8b7 100%);
+      border: 1.5px solid rgba(115, 79, 44, 0.78);
+      outline: 1px solid rgba(115, 79, 44, 0.34);
+      outline-offset: -5px;
+      border-radius: 4px;
+      box-shadow:
+        0 8px 20px rgba(42, 26, 13, 0.26),
+        inset 0 0 14px rgba(139, 101, 60, 0.22);
+      transform: rotate(var(--tilt, 0deg));
+      text-align: center;
+      break-inside: avoid;
+      page-break-inside: avoid;
+      cursor: zoom-in;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .chronicle-prop:hover {
+      transform: rotate(0deg) scale(1.03);
+      box-shadow: 0 12px 26px rgba(42, 26, 13, 0.36);
+    }
+
+    .prop-corner {
+      position: absolute;
+      font-size: 9px;
+      line-height: 1;
+      color: rgba(116, 80, 44, 0.7);
+      pointer-events: none;
+    }
+    .prop-corner.tl { top: 2px; left: 4px; }
+    .prop-corner.tr { top: 2px; right: 4px; }
+    .prop-corner.bl { bottom: 2px; left: 4px; }
+    .prop-corner.br { bottom: 2px; right: 4px; }
+
+    .prop-frame {
+      overflow: hidden;
+      border-radius: 2px;
+      border: 1px solid rgba(86, 56, 30, 0.6);
+      background: #2b2118;
+    }
+
+    .prop-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      filter: sepia(0.08) contrast(1.03);
+    }
+
+    .chronicle-prop figcaption {
+      margin-top: 8px;
+      line-height: 1.22;
+    }
+
+    .prop-title {
+      display: block;
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: var(--accent-crimson);
+    }
+
+    .prop-subtitle {
+      display: block;
+      margin-top: 2px;
+      font-size: 11.5px;
+      font-style: italic;
+      color: var(--ink-muted);
+    }
+
+    .prop-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      align-items: flex-start;
+      margin: 20px 0 8px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .prop-scroll {
+      width: 100%;
+      max-width: 420px;
+    }
+
+    .prop-seal {
+      width: 100%;
+      max-width: 205px;
+    }
+
+    .prop-scene {
+      flex: 1 1 240px;
+      max-width: 315px;
+    }
+
+  .prop-inn-fight-row,
+  .prop-logan-nat1-row,
+  .prop-church-rage-row,
+  .prop-stables-fight-row,
+  .prop-chapel-run-row,
+  .prop-chapel-night-row {
+    margin-top: 18px;
+    margin-bottom: 4px;
+  }
+
+  .chronicle-list > li.prop-list-item {
+    list-style: none;
+    margin-left: 0;
+    padding-left: 0;
+  }
+
+  .chronicle-list > li.prop-list-item::before {
+    content: none;
+  }
+
+  .chronicle-list > li.chronicle-divider {
+    margin: 16px 0 18px;
+    padding: 0;
+  }
+
+  .chronicle-list > li.chronicle-divider::before {
+    content: none;
+  }
+
+  .chronicle-list > li.sub-continue { margin-top: -6px; }
+  .chronicle-list > li.mist-end { list-style: none; height: 0; margin: 0; padding: 0; }
+  .chronicle-list > li.mist-end::before { content: none; }
+  .mist-smoke {
+    position: absolute; left: 0; width: 100%; pointer-events: none; z-index: 0;
+    mix-blend-mode: multiply; opacity: 0.6;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+    -webkit-mask-image: linear-gradient(transparent, #000 6%, #000 94%, transparent), linear-gradient(90deg, #000 0, transparent 190px, transparent calc(100% - 190px), #000 100%);
+    -webkit-mask-composite: source-in;
+    mask-image: linear-gradient(transparent, #000 6%, #000 94%, transparent), linear-gradient(90deg, #000 0, transparent 190px, transparent calc(100% - 190px), #000 100%);
+    mask-composite: intersect;
+    background: radial-gradient(ellipse at 0% 50%, rgba(8,2,2,.85), transparent 60%), radial-gradient(ellipse at 100% 50%, rgba(110,10,6,.8), transparent 60%), var(--mist-noise);
+    background-size: auto, auto, 1000px 1000px;
+  }
+  .chronicle-list.has-mist > li { position: relative; z-index: 1; }
+
+  .chronicle-list > li.mist-divider { margin: 26px 0 28px; }
+  .mist-band {
+    position: relative; height: 56px; overflow: hidden;
+    border-top: 7px solid #0d0807; border-bottom: 7px solid #0d0807;
+    background: repeating-linear-gradient(115deg,#0d0807 0 10px,#7a1210 10px 16px,#0d0807 16px 22px,#b3231a 22px 25px);
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  @media (min-width: 1100px) { body.wide-layout .mist-band { margin-right: -200px; } }
+  .mist-band::before { content: ""; position: absolute; inset: 0;
+    background: repeating-linear-gradient(65deg,transparent 0 14px,rgba(0,0,0,.65) 14px 22px,transparent 22px 40px); }
+  .mist-band::after { content: ""; position: absolute; inset: 0;
+    background: linear-gradient(90deg,#0d0807 0,transparent 18%,transparent 82%,#0d0807 100%); }
+
+  .chronicle-list > li.chronicle-divider hr {
+    border: 0;
+    border-top: 1px solid var(--accent-bronze);
+    opacity: 0.55;
+    margin: 0;
+  }
+
+  @media (min-width: 1100px) { body.wide-layout .scene-figure.scene-xl { max-width: 840px !important; width: 840px; margin-left: 50px; } }
+  .scene-figure { max-width: 620px !important; margin: 14px auto 18px; }
+  .scene-figure .prop-title { font-size: 13px; line-height: 1.3; }
+  .prop-scene-wide {
+    flex: 1 1 100%;
+    max-width: 540px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+    .prop-scene .prop-frame {
+      position: relative;
+    }
+
+    .prop-scene .prop-frame::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      box-shadow: inset 0 0 28px rgba(74, 46, 20, 0.45);
+      background: radial-gradient(ellipse at center, transparent 58%, rgba(234, 216, 183, 0.28) 100%);
+    }
+
+    .prop-scene .prop-frame img {
+      filter: sepia(0.36) contrast(0.96) brightness(0.97) saturate(0.86);
+    }
+
+    .prop-letter-row .chronicle-prop {
+      flex: 1 1 220px;
+      max-width: 265px;
+    }
+
+    /* Top & Footer Back-to-List Navigation */
+    .chronicle-nav {
+      position: relative;
+      z-index: 3;
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: flex-start;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #6a1f18;
+      text-decoration: none;
+      padding: 4px 10px;
+      border: 1px solid rgba(116, 80, 44, 0.45);
+      border-radius: 3px;
+      background: rgba(251, 243, 224, 0.62);
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .back-link:hover {
+      background: #6a1f18;
+      color: #f8eed9;
+      border-color: #6a1f18;
+    }
+
+    .footer-back {
+      display: block;
+      margin-top: 8px;
+    }
+
+    /* Dotted Edge Character Portraits */
+    .portrait-medallion {
+      position: relative;
+      z-index: 3;
+      width: 132px;
+      margin: 2px 0 12px;
+      padding: 6px 6px 8px;
+      background: linear-gradient(180deg, #f8efd9 0%, #ead8b7 100%);
+      border: 1.5px solid rgba(115, 79, 44, 0.72);
+      border-radius: 4px;
+      box-shadow:
+        0 6px 16px rgba(42, 26, 13, 0.26),
+        inset 0 0 10px rgba(139, 101, 60, 0.22);
+      transform: rotate(var(--tilt, 0deg));
+      break-inside: avoid;
+      page-break-inside: avoid;
+      cursor: zoom-in;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .portrait-medallion:hover {
+      transform: rotate(0deg) scale(1.04);
+      box-shadow: 0 10px 24px rgba(42, 26, 13, 0.35);
+    }
+
+    .portrait-medallion.side-right {
+      float: right;
+      margin-left: 20px;
+      margin-right: -12px;
+    }
+
+    .portrait-medallion.side-left {
+      float: left;
+      margin-right: 20px;
+      margin-left: -12px;
+    }
+
+    .portrait-frame {
+      width: 100%;
+      aspect-ratio: 1 / 1.05;
+      overflow: hidden;
+      border-radius: 2px;
+      border: 1px solid rgba(86, 56, 30, 0.55);
+      background: #2b2118;
+    }
+
+    .portrait-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+      filter: sepia(0.14) contrast(1.03);
+    }
+
+    .portrait-medallion figcaption {
+      text-align: center;
+      margin-top: 6px;
+      line-height: 1.18;
+    }
+
+    .portrait-name {
+      display: block;
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent-crimson);
+      letter-spacing: 0.04em;
+    }
+
+    .portrait-role {
+      display: block;
+      font-size: 11.5px;
+      font-style: italic;
+      color: var(--ink-muted);
+    }
+
+    /* Footer Colophon */
+    .chronicle-footer {
+      position: relative;
+      z-index: 2;
+      margin-top: 18px;
+      padding-top: 12px;
+      border-top: 1px solid var(--rule-line);
+      text-align: center;
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 11px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    /* Lightbox for interactive HTML viewing */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 13, 8, 0.85);
+      z-index: 999;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      cursor: zoom-out;
+    }
+    .lightbox.open {
+      display: flex;
+    }
+    .lightbox-card {
+      background: var(--parchment-light);
+      padding: 12px 12px 16px;
+      border: 2px solid var(--accent-bronze);
+      border-radius: 4px;
+      max-width: 90vw;
+      max-height: 90vh;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7);
+    }
+    .lightbox-card img {
+      max-width: 78vw;
+      max-height: 76vh;
+      display: block;
+      border: 1px solid rgba(90, 60, 32, 0.5);
+    }
+    .lb-nav { position: fixed; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--accent-bronze); background: var(--parchment-light); color: var(--accent-crimson); font-size: 28px; line-height: 1; cursor: pointer; z-index: 1000; }
+    .lb-nav[hidden] { display: none; }
+    .lb-nav:disabled { opacity: 0.3; cursor: default; }
+    .lb-prev { left: 14px; }
+    .lb-next { right: 14px; }
+    .lightbox-caption {
+      margin-top: 10px;
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 15px;
+      color: var(--accent-crimson);
+      letter-spacing: 0.06em;
+    }
+
+    /* Responsive screen tweaks */
+    @media screen and (max-width: 680px) {
+      .paper-shell {
+        margin: 0;
+        padding: 16px;
+        border: none;
+        border-radius: 0;
+      }
+      .paper-frame {
+        padding: 18px 16px;
+      }
+      .cast-grid {
+        grid-template-columns: 1fr;
+      }
+      .portrait-medallion {
+        width: 112px;
+      }
+      .portrait-medallion.side-right { margin-right: 0; }
+      .portrait-medallion.side-left { margin-left: 0; }
+    }
+
+    /* Print / PDF Styles: zero gradients, zero patterns, zero box-shadow SMasks for instant scrolling */
+    @media print {
+      html, body {
+        background: #ecdab9 !important;
+        font-size: 13.7px;
+        line-height: 1.46;
+      }
+
+      .paper-shell {
+        max-width: none;
+        width: 100%;
+        margin: 0;
+        padding: 8mm 12mm 7mm;
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+        min-height: 0;
+        overflow: visible;
+        background: #ecdab9 !important;
+      }
+
+      .paper-shell::before {
+        display: none !important;
+      }
+
+      .paper-frame {
+        padding: 13px 20px 12px;
+        border-color: #8c6a43;
+        outline-color: #b7966b;
+      }
+
+      .chronicle-header {
+        padding-bottom: 8px;
+        margin-bottom: 12px;
+        border-bottom-color: #a9865b;
+      }
+
+      .chronicle-header h1 {
+        font-size: 25px;
+        text-shadow: none;
+      }
+
+      .header-divider::before,
+      .header-divider::after {
+        background: #9f7c52;
+      }
+
+      .cast-ledger {
+        padding: 10px 16px;
+        margin-bottom: 14px;
+        break-inside: avoid;
+        background: #f4e6ca;
+        border-color: #b39267;
+        box-shadow: none;
+      }
+
+      .cast-grid, .npc-block, .npc-ledger {
+        font-size: 13px;
+      }
+
+      .npc-ledger {
+        margin-top: 14px;
+        margin-bottom: 8px;
+      }
+
+      .story-section {
+        padding: 4px 0 6px;
+        margin-bottom: 2px;
+      }
+
+      .section-heading {
+        font-size: 16.5px;
+        margin-bottom: 7px;
+      }
+
+      .chronicle-list > li {
+        margin-bottom: 6.5px;
+      }
+
+      .portrait-medallion {
+        width: 100px;
+        padding: 4px 4px 5px;
+        background: #f5e8cc;
+        border: 1.5px solid #86623a;
+        box-shadow: none;
+        transform: none;
+      }
+
+      .portrait-frame {
+        border-color: #7b5630;
+      }
+
+      .portrait-frame img {
+        filter: none;
+      }
+
+      .portrait-medallion.side-right {
+        margin-left: 16px;
+        margin-right: -6px;
+      }
+
+      .portrait-medallion.side-left {
+        margin-right: 16px;
+        margin-left: -6px;
+      }
+
+      .portrait-name { font-size: 11px; }
+      .portrait-role { font-size: 10px; }
+
+      .section-vignette {
+        margin: 2px 0 6px;
+        padding: 0;
+      }
+
+      .vignette-sketch {
+        width: 196px;
+        opacity: 1;
+      }
+
+      .vignette-sketch.vignette-prop-photo {
+        width: 168px;
+      }
+
+      .chronicle-prop {
+        padding: 6px 6px 7px;
+        box-shadow: none;
+        transform: none;
+        background: #f5e8cc;
+        border-color: #86623a;
+      }
+
+      .prop-row {
+        gap: 12px;
+        margin: 12px 0 4px;
+      }
+
+      .prop-scroll {
+        max-width: 300px;
+      }
+
+      .prop-seal {
+        max-width: 150px;
+      }
+
+      .prop-scene {
+        max-width: 255px;
+      }
+
+      .prop-scene-wide {
+        max-width: 380px;
+      }
+
+      .prop-letter-row .chronicle-prop {
+        max-width: 185px;
+      }
+
+      .prop-title { font-size: 10.5px; }
+      .prop-subtitle { font-size: 9.5px; }
+
+      .chronicle-nav,
+      .footer-back {
+        display: none !important;
+      }
+
+      .chronicle-footer {
+        margin-top: 10px;
+        padding-top: 8px;
+        border-top-color: #a9865b;
+      }
+
+      .lightbox {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="wide-layout">
+  <article class="paper-shell">
+    <div class="paper-frame">
+      <span class="corner tl" aria-hidden="true">❖</span>
+      <span class="corner tr" aria-hidden="true">❖</span>
+      <span class="corner bl" aria-hidden="true">❖</span>
+      <span class="corner br" aria-hidden="true">❖</span>
+
+      <nav class="chronicle-nav" aria-label="Chronicle navigation">
+        <a class="back-link" href="../index.html">&larr; All Chronicles</a>
+      </nav>
+
+      <header class="chronicle-header">
+        <div class="campaign-kicker">The Disappearance of Baile na Muice &middot; Campaign Chronicle</div>
+        <h1>Session 4 Chronicle</h1>
+        <div class="header-divider"><span>✦</span></div>
+      </header>
+
+      
+    <section class="cast-ledger">
+      <div class="ledger-header">
+        <span class="ornament">❖</span>
+        <h2>Cast &amp; Party Mapping</h2>
+        <span class="ornament">❖</span>
+      </div>
+      <ul class="cast-grid">
+        <li><strong>Aaron</strong>: <strong>Orton Meribald</strong> (Dwarf Paladin)</li>
+<li><strong>Aidan</strong>: <strong>Hanan</strong> (Human Monk)</li>
+<li><strong>Bryan</strong>: <strong>Faolán</strong> (Human Druid)</li>
+<li><strong>Daragh</strong>: <strong>Broder</strong> (Human Barbarian)</li>
+<li><strong>Mark Kearns</strong>: <strong>Torin Mór</strong> (Goliath Monk)</li>
+<li><strong>Mark McHugh</strong>: <strong>Logan Grimnar</strong> (Human Paladin)</li>
+<li><strong>Sam</strong>: <strong>Mórchloch An Gharda</strong> (Goliath Barbarian)</li>
+<li><strong>Sofia</strong>: <strong>Maeve Silverthorn</strong> (High Elf Ranger)</li>
+<li><strong>Zach</strong>: <strong>Father Ned</strong> (Human Cleric) <em>(played by the DM this session)</em></li>
+      </ul>
+    </section>
+  
+
+      <main class="chronicle-body">
+        
+      <section class="story-section section-idx-0">
+        <div class="section-inner">
+          <h2 class="section-heading">
+            <span class="heading-flourish">❦</span>
+            <span>1. The Road to Baile na gCrann</span>
+          </h2>
+          <div class="section-body">
+            
+            
+            <ul class="chronicle-list">
+    <li>The party gathered to decide their next move, and <strong>Faolán</strong> floated the idea of splitting up. Both he and <strong>Hanan</strong> had grown up in these woods: <strong>Faolán</strong> at a monastery to the east, <strong>Hanan</strong> in a small hovel further north. Each had a pull toward home ground, and the debate began.</li>
+<li class="has-roll">Then the old roads came flooding back to <strong>Faolán</strong>: every landmark between here and <strong>Baile na gCrann</strong>, clear as a map. <strong>Hanan</strong> wanted to make for his hovel, but <strong>Faolán</strong> reminded everyone that they had been tasked with finding <strong>Cillín</strong>, and that <strong>Órlaith</strong> had told them he lived in a cottage by the gate of <strong>Baile na gCrann</strong>. The hovel could wait <strong>[NAT 20]</strong>.<aside class="roll-box"><span>Faolán History - <strong>NAT 20</strong></span><span>Hanan History - <strong>7</strong></span></aside></li>
+<li><strong>Faolán</strong> named <strong>Broder</strong> the leader and left the call to him. <strong>Hanan</strong> fretted about the plants they still needed for the rub, but the decision was made: the whole party would go to <strong>Baile na gCrann</strong> together.</li>
+  </ul>
+            
+          </div>
+        </div>
+      </section>
+      
+    
+
+      <section class="story-section section-idx-1">
+        <div class="section-inner">
+          <h2 class="section-heading">
+            <span class="heading-flourish">❦</span>
+            <span>2. Eyes Beyond the Flame</span>
+          </h2>
+          <div class="section-body">
+            
+            
+            <ul class="chronicle-list">
+    <li>Darkness pressed in on the road. <strong>Faolán</strong> called up a <em>Produce Flame</em> in his palm, and in its glow he spotted a bright blue bloom by the wayside: an <strong>arcane thistle</strong>, big enough, with a rest to prepare it, to make <strong>four rubs</strong>. He plucked it carefully.</li>
+<li class="has-roll"><strong>Maeve</strong> thought she saw eyes watching from just beyond the light.<aside class="roll-box"><span>Maeve Perception - <strong>8</strong></span></aside></li>
+<li class="has-roll"><strong>Torin</strong> never saw it coming. A clawed shape burst out of the dark at the very edge of the flame and lunged at him, then bounced back as if it had hit a wall <strong>[NAT 1]</strong>.<aside class="roll-box"><span>Torin Roll - <strong>NAT 1</strong></span><span>Torin Dexterity - <strong>12</strong></span></aside></li>
+<li>The party turned on it as one.<ul class="chronicle-sublist"><li class="has-roll"><strong>Maeve</strong>'s crossbow bolt struck home.<aside class="roll-box"><span>Maeve Light Crossbow - <strong>19</strong></span><span class="roll-dmg">7 Damage</span></aside></li><li class="has-roll"><strong>Broder</strong> hurled his handaxe, which missed the creature entirely and clipped a lock of <strong>Torin</strong>'s hair on the way past.<aside class="roll-box"><span>Broder Handaxe Throw - <strong>3</strong> (<strong>Miss</strong>)</span></aside></li><li class="has-roll"><strong>Logan</strong> loosed an arrow from his shortbow, which also missed and took a little more of <strong>Torin</strong>'s hair with it. <strong>Torin</strong> was beginning to take this personally.<aside class="roll-box"><span>Logan Shortbow - <strong>4</strong> (<strong>Miss</strong>)</span></aside></li><li class="has-roll"><strong>Faolán</strong> hurled his flame and it burned into the creature.<aside class="roll-box"><span>Faolán Produce Flame</span><span class="roll-dmg">8 Damage</span></aside></li><li class="has-roll"><strong>Hanan</strong> finished it, gripping the <strong>Staff of Flowers</strong> two-handed and bringing it down on the creature's head.<aside class="roll-box"><span>Hanan Staff of Flowers - <strong>20</strong></span><span class="roll-dmg">7 Damage</span></aside></li></ul></li>
+<li class="has-roll">In the quiet afterwards <strong>Torin</strong> gathered the rest of the flowers they needed. Together with the sprig <strong>Maeve</strong> had grown from the <strong>Staff of Flowers</strong>, enough for one rub, and <strong>Faolán</strong>'s big thistle, enough for four, the party now carried the makings of <strong>five rubs</strong>. <strong>Maeve</strong> searched the undergrowth for anything more and found nothing.<aside class="roll-box"><span>Maeve Nature - <strong>10</strong></span></aside></li>
+<li class="has-roll"><strong>Faolán</strong> led on through the night. Two hours later the shape of a ruined settlement rose out of the dark, and above it the broken outline of a monastery. <strong>Chú Chú</strong> took to the air to scout ahead.<aside class="roll-box"><span>Faolán Survival - <strong>11</strong></span></aside></li>
+<li class="has-roll"><strong>Hanan</strong> climbed a tree without a sound and looked down on what had once been <strong>Baile na gCrann</strong>. Roughly a dozen figures moved between scattered fires. And at the gate stood an armoured man with piercing blue eyes.<aside class="roll-box"><span>Hanan Stealth - <strong>19</strong></span></aside><ul class="chronicle-sublist"><li>📷 Image idea: Hanan in the treetop, looking down on a ruined town lit by scattered fires, the armoured man at the gate with blue eyes glinting.</li></ul></li>
+  </ul>
+            
+          </div>
+        </div>
+      </section>
+      
+    
+
+      <section class="story-section section-idx-2">
+        <div class="section-inner">
+          <h2 class="section-heading">
+            <span class="heading-flourish">❦</span>
+            <span>3. The Gate of Baile na gCrann</span>
+          </h2>
+          <div class="section-body">
+            
+            
+            <ul class="chronicle-list">
+    <li class="has-roll"><strong>Hanan</strong> vaulted the fence, and the fight was on.<aside class="roll-box"><span>Hanan Fence Vault - <strong>17</strong></span></aside></li>
+<li class="has-roll"><strong>Broder</strong> flew into a <strong>RAGE</strong> and charged the armoured man, his greataxe biting deep. Up close the horror of him was plain: his armour was fused to his skin, and a greatsword lay beside him.<aside class="roll-box"><span>Broder Greataxe - <strong>21</strong></span><span class="roll-dmg">9 Damage</span></aside></li>
+<li class="has-roll"><strong>Maeve</strong> marked him with <em>Hunter's Mark</em>, though her bolt went wide.<aside class="roll-box"><span>Maeve Crossbow - <strong>10</strong> (<strong>Miss</strong>)</span></aside></li>
+<li class="has-roll"><strong>Torin</strong> stepped in with a <em>Flurry of Blows</em>. The first snapped the man's head back and sent his helmet flying; the second knocked his jaw clean off, and the armoured man went down. No one was sure he was finished until <strong>Maeve</strong>'s <em>Hunter's Mark</em> came free of him, and they knew he was dead.<aside class="roll-box"><span>Torin Flurry of Blows - <strong>15</strong> and <strong>15</strong></span></aside><ul class="chronicle-sublist"><li>📷 Image idea: Torin's Flurry of Blows sending the helmet and jaw flying from the armoured man, blue eyes still blazing.</li></ul></li>
+<li>From all around, the creatures came rushing in to claw and bite.</li>
+<li>The brawl spread across the ruined gate.<ul class="chronicle-sublist"><li class="has-roll"><strong>Logan</strong> raised a <em>Shield of Faith</em> and waded in with his longsword, landing one heavy cut and later finishing a foe with a <em>Divine Smite</em>.<aside class="roll-box"><span>Logan Longsword</span><span class="roll-dmg">10 Damage</span><span>Divine Smite</span><span class="roll-dmg">13 Damage</span></aside></li><li><strong>Mórchloch</strong> flew into a <strong>RAGE</strong>, his arms becoming blades, and cleaved through creature after creature.</li><li>Overhead, <strong>Chú Chú</strong> spotted eight more creatures pouring in.</li><li class="has-roll"><strong>Orton</strong> landed a <em>Divine Smite</em>, but the holy power found nothing extra to burn: whatever these things were, they were neither fiend nor undead. He then raised a <em>Shield of Faith</em> of his own.<aside class="roll-box"><span>Orton Divine Smite</span><span class="roll-dmg">9 Damage</span></aside></li><li><strong>Hanan</strong> tangled with a sprinter and then with a creature that was on fire.</li><li><strong>Broder</strong> cleaved his way through the press with a roar of <em>"Victory or Valhalla!"</em></li><li><strong>Maeve</strong> climbed onto a cottage roof to scout the cottages below.</li><li><strong>Torin</strong> knelt by the fallen armoured man and took a <strong>burnt map page</strong> from his body.</li></ul></li>
+<li class="has-roll">As the fight wound down, <strong>Broder</strong> stumbled against a fence, ill and queasy. <strong>Faolán</strong> looked him over and saw heavy bleeding. The wounds were counted across the group:<aside class="roll-box"><span>Faolán Medicine - <strong>19</strong></span></aside><ul class="chronicle-sublist"><li><strong>Broder</strong> and <strong>Mórchloch</strong>: two bad bites each.</li><li><strong>Hanan</strong>: rough bites, sore but not threatening.</li><li><strong>Torin</strong> and <strong>Logan</strong>: mostly okay.</li><li><strong>Orton</strong>: not a scratch.</li></ul></li>
+<li><strong>Orton</strong>, who had come far too close to death not long ago and was now a dwarf of great caution, went looking for the safest possible place to hide and rest. He found a tree with a hollowed-out centre, climbed in, and discovered it was filled with blood, waist high on a dwarf. He climbed back out.<ul class="chronicle-sublist"><li>📷 Image idea: Orton standing in a hollow tree, waist deep in blood, deeply regretting his choice.</li></ul></li>
+<li class="has-roll"><strong>Mórchloch</strong> went to see what the fuss was about.<aside class="roll-box"><span>Mórchloch Investigation - <strong>7</strong></span></aside></li>
+<li>Meanwhile <strong>Maeve</strong> spotted the dragonfly symbol marking a cottage near the gate: <strong>Cillín</strong>'s cottage. <strong>Faolán</strong>, <strong>Maeve</strong> and <strong>Hanan</strong> went to check on him, but he was not there. The town lay in ruins, and only the creatures remained.</li>
+  </ul>
+            
+          </div>
+        </div>
+      </section>
+      
+    
+
+      <section class="story-section section-idx-3">
+        <div class="section-inner">
+          <h2 class="section-heading">
+            <span class="heading-flourish">❦</span>
+            <span>4. The Key and the Box</span>
+          </h2>
+          <div class="section-body">
+            
+            
+            <ul class="chronicle-list">
+    <li class="has-roll"><strong>Maeve</strong> and <strong>Hanan</strong> searched the bed and the room, and <strong>Broder</strong> collapsed onto the bed.<aside class="roll-box"><span>Maeve Investigation - <strong>13</strong></span><span>Hanan Investigation - <strong>14</strong></span></aside></li>
+<li><strong>Hanan</strong> found the box. <strong>Cormac</strong> had held <strong>Cillín</strong>'s key, and <strong>Mórchloch</strong> had found that key in <strong>Cormac</strong>'s house; <strong>Órlaith</strong> had told them the box held something they could put to better use. <strong>Hanan</strong> brought it over to <strong>Mórchloch</strong> and jokingly told him to <em>"give it here"</em>.</li>
+<li class="has-roll">But <strong>Mórchloch</strong> was not himself. Delirious from his bites, he became agitated, convinced <strong>Hanan</strong> was trying to rob him, and grabbed for the box. <strong>Hanan</strong> twisted it out of his grip, and <strong>Mórchloch</strong> stumbled, weaker than he had ever been.<aside class="roll-box"><span>Hanan Dexterity - <strong>21</strong></span><span>Mórchloch Strength (Disadvantage) - <strong>7</strong></span></aside></li>
+<li><strong>Faolán</strong> saw his friend in trouble and hurried to help him. Then <strong>Hanan</strong> reached for the key, and <strong>Mórchloch</strong> swiped him away. <strong>Faolán</strong> saw it, and he did not like what he saw: <strong>Hanan</strong>, it looked to him, was trying to rob a badly hurt man. He glared at <strong>Hanan</strong>.</li>
+<li>Then <strong>Maeve</strong> reached for the key too, and also failed. That was too much for <strong>Faolán</strong>. A furious argument broke out, and he branded both <strong>Hanan</strong> and <strong>Maeve</strong> thieves. <strong>Hanan</strong> argued that they might need whatever was inside. <strong>Faolán</strong> shot back that decisions like this were for the whole team to agree on, and that you do not steal from people who are badly hurt and cannot protect themselves.</li>
+<li><strong>Maeve</strong> was wracked with guilt as she realised how it had looked. Both sides had only wanted to do right by the party, but a rift had opened, and <strong>Faolán</strong> had lost a great deal of trust in <strong>Maeve</strong> and <strong>Hanan</strong>.<ul class="chronicle-sublist"><li>📷 Image idea: Faolán standing protectively over a slumped Mórchloch, glaring at Hanan, who holds the box, and Maeve, guilt on her face.</li></ul></li>
+<li class="has-roll">The party took a short rest in the cottage while <strong>Father Ned</strong> set to work preparing the rub. Afterwards <strong>Broder</strong> and <strong>Mórchloch</strong> were sweating profusely, and the green symbols on <strong>Mórchloch</strong>'s stone skin dimmed to blue.<aside class="roll-box"><span>Broder Constitution - <strong>9</strong></span><span>Mórchloch Constitution - <strong>8</strong></span></aside></li>
+<li><strong>Maeve</strong> worked <strong>Father Ned</strong>'s rub into one bite on each of them. But one wound on each was still bad, and the last of the magic in those bites dragged them both into unconsciousness.</li>
+<li>With everyone together and in agreement this time, <strong>Orton</strong> took the key from the unconscious <strong>Mórchloch</strong> and opened <strong>Cillín</strong>'s box. Inside lay a <strong>stone cat pendant with emerald eyes</strong>. After some talk of who should have it, the party agreed to wait for <strong>Mórchloch</strong> to recover before deciding.</li>
+<li>The party resigned itself to a night with two comrades down, until <strong>Orton</strong> suddenly remembered that he could cast <em>Cure Wounds</em>. He had forgotten he had the spell. His healing reached <strong>Broder</strong> and <strong>Mórchloch</strong>, and both of them woke.</li>
+<li>Once <strong>Mórchloch</strong> was awake, he was shown the pendant, and he put it on.<ul class="chronicle-sublist"><li>📷 Image idea: Mórchloch, freshly woken, fastening the stone cat pendant with emerald eyes around his neck.</li></ul></li>
+  </ul>
+            
+          </div>
+        </div>
+      </section>
+      
+    
+
+      <section class="story-section section-idx-4">
+        <div class="section-inner">
+          <h2 class="section-heading">
+            <span class="heading-flourish">❦</span>
+            <span>5. The Long Night</span>
+          </h2>
+          <div class="section-body">
+            
+            
+            <ul class="chronicle-list">
+    <li class="has-roll"><strong>Hanan</strong> shored up the ceiling and cleared away the last of the smouldering wood. <strong>Torin</strong> studied the door and decided it simply had to be put back exactly the way it was.<aside class="roll-box"><span>Hanan Ceiling Repair - <strong>24</strong></span><span>Torin Door Check - <strong>4</strong></span></aside></li>
+<li>The party settled in for a long rest. <strong>Chú Chú</strong> kept watch, with orders to wake <strong>Maeve</strong> from her elven trance if anything strange appeared. He was the only one truly awake.</li>
+<li>As the party slept, <strong>Faolán</strong> dreamed. He was chasing a wolf, trying to catch it. Then he was looking out through the hawk's eyes, at men on horseback searching the dark. Something pointed at <strong>Chú Chú</strong>.</li>
+<li>And the spirit hawk burned to ash.<ul class="chronicle-sublist"><li>📷 Image idea: Chú Chú bursting into ash and embers against the night sky, riders below, a single figure pointing up.</li></ul></li>
+  </ul>
+            
+          </div>
+        </div>
+      </section>
+      
+    
+      </main>
+
+      
+    <section class="cast-ledger npc-ledger">
+      <div class="ledger-header">
+        <span class="ornament">❖</span>
+        <h2>Key Figures &amp; NPCs</h2>
+        <span class="ornament">❖</span>
+      </div>
+      <ul class="npc-list">
+        <li><strong>Chú Chú</strong>: <strong>Faolán</strong>'s spirit hawk, his eyes in the sky.</li>
+<li><strong>Cillín</strong>: Brother of <strong>Cormac</strong> and <strong>Órlaith</strong>; <strong>Órlaith</strong> told the party he lived in a cottage by the gate of <strong>Baile na gCrann</strong>.</li>
+<li><strong>The Armoured Man</strong>: Guardian of the ruined gate, with piercing blue eyes, his armour fused to his skin and a greatsword at his side.</li>
+      </ul>
+    </section>
+  
+
+      <footer class="chronicle-footer">
+        ✦ &nbsp; Recorded from session-04-chronicle.md &nbsp; ✦
+        <span class="footer-back"><a class="back-link" href="../index.html">&larr; Return to Campaign Chronicles</a></span>
+      </footer>
+    </div>
+  </article>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Character portrait preview">
+    <div class="lightbox-card">
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+  <button class="lb-nav lb-prev" id="lb-prev" type="button" aria-label="Previous image" hidden>&lsaquo;</button>
+  <button class="lb-nav lb-next" id="lb-next" type="button" aria-label="Next image" hidden>&rsaquo;</button>
+
+  <script>
+    (function () {
+      const lb = document.getElementById("lightbox");
+      const lbImg = document.getElementById("lightbox-img");
+      const lbCap = document.getElementById("lightbox-caption");
+      const lbPrev = document.getElementById("lb-prev");
+      const lbNext = document.getElementById("lb-next");
+      let lbList = null, lbIdx = 0;
+      const closeLb = () => { lb.classList.remove("open"); lbPrev.hidden = true; lbNext.hidden = true; };
+      const showLb = (el) => {
+        lbImg.src = el.dataset.fullsrc;
+        lbImg.alt = el.dataset.caption;
+        lbCap.textContent = el.dataset.caption;
+        lb.classList.add("open");
+        const multi = !!lbList && lbList.length > 1;
+        lbPrev.hidden = !multi; lbNext.hidden = !multi;
+        if (multi) {
+          lbPrev.disabled = lbIdx === 0;
+          lbNext.disabled = lbIdx === lbList.length - 1;
+          el.scrollIntoView({ block: "nearest", inline: "start" });
+        }
+      };
+      const stepLb = (d) => {
+        if (!lbList) return;
+        const n = lbIdx + d;
+        if (n < 0 || n >= lbList.length) return;
+        lbIdx = n; showLb(lbList[n]);
+      };
+      document.querySelectorAll(".portrait-medallion, .chronicle-prop").forEach((el) => {
+        el.addEventListener("click", () => {
+          const track = el.closest(".gallery-track");
+          lbList = track ? [...track.querySelectorAll(".portrait-medallion, .chronicle-prop")] : null;
+          lbIdx = lbList ? lbList.indexOf(el) : 0;
+          showLb(el);
+        });
+      });
+      lb.addEventListener("click", closeLb);
+      lbPrev.addEventListener("click", (e) => { e.stopPropagation(); stepLb(-1); });
+      lbNext.addEventListener("click", (e) => { e.stopPropagation(); stepLb(1); });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeLb();
+        if (!lb.classList.contains("open")) return;
+        if (e.key === "ArrowLeft") stepLb(-1);
+        if (e.key === "ArrowRight") stepLb(1);
+      });
+      // Red mist smoke: from the mist divider to the mist-end marker.
+      const placeMist = () => {
+        document.querySelectorAll(".mist-smoke").forEach((n) => n.remove());
+        document.querySelectorAll(".chronicle-list").forEach((ul) => {
+          const start = ul.querySelector(".mist-divider");
+          const end = ul.querySelector(".mist-end");
+          if (!start || !end) return;
+          ul.classList.add("has-mist");
+          ul.style.position = "relative";
+          const top = start.offsetTop + start.offsetHeight / 2;
+          const o = document.createElement("div");
+          o.className = "mist-smoke";
+          const shell = ul.closest(".paper-shell") || ul.parentElement;
+          const sr = shell.getBoundingClientRect(), ur = ul.getBoundingClientRect();
+          o.style.left = sr.left - ur.left + "px";
+          o.style.width = sr.width + "px";
+          o.style.top = top + "px";
+          o.style.height = Math.max(0, end.offsetTop - top) + "px";
+          o.style.setProperty("--mist-noise", 'url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27800%27%20height%3D%27800%27%3E%3Cfilter%20id%3D%27f%27%20x%3D%270%27%20y%3D%270%27%20width%3D%27100%25%27%20height%3D%27100%25%27%3E%3CfeTurbulence%20type%3D%27fractalNoise%27%20baseFrequency%3D%270.004%200.008%27%20numOctaves%3D%273%27%20seed%3D%275%27%20stitchTiles%3D%27stitch%27%2F%3E%3CfeColorMatrix%20type%3D%27matrix%27%20values%3D%270%200%200%200%200.40%20%200%200%200%200%200.02%20%200%200%200%200%200.015%20%200%200%200%203.0%20-1.14%27%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%27100%25%27%20height%3D%27100%25%27%20filter%3D%27url%28%23f%29%27%2F%3E%3C%2Fsvg%3E")');
+          ul.prepend(o);
+        });
+      };
+      window.addEventListener("load", placeMist);
+      window.addEventListener("resize", placeMist);
+      placeMist();
+      // Margin roll boxes: stop tall boxes overlapping the next one.
+      const placeRollBoxes = () => {
+        const boxes = [...document.querySelectorAll(".roll-box")];
+        boxes.forEach((b) => (b.style.top = ""));
+        if (getComputedStyle(boxes[0] || document.body).position !== "absolute") return;
+        let prevBottom = -Infinity;
+        boxes.forEach((b) => {
+          const r = b.getBoundingClientRect();
+          if (r.top < prevBottom + 8) b.style.top = 2 + (prevBottom + 8 - r.top) + "px";
+          prevBottom = b.getBoundingClientRect().bottom;
+        });
+      };
+      window.addEventListener("load", placeRollBoxes);
+      window.addEventListener("resize", placeRollBoxes);
+      placeRollBoxes();
+      document.querySelectorAll(".scene-gallery").forEach((g) => {
+        const track = g.querySelector(".gallery-track");
+        const prev = g.querySelector(".gallery-prev");
+        const next = g.querySelector(".gallery-next");
+        const step = () => {
+          const item = track.querySelector(".gallery-item");
+          return item ? item.getBoundingClientRect().width + 14 : track.clientWidth;
+        };
+        const update = () => {
+          prev.disabled = track.scrollLeft <= 4;
+          next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
+        };
+        prev.addEventListener("click", () => track.scrollBy({ left: -step(), behavior: "smooth" }));
+        next.addEventListener("click", () => track.scrollBy({ left: step(), behavior: "smooth" }));
+        track.addEventListener("scroll", update, { passive: true });
+        window.addEventListener("resize", update);
+        update();
+      });
+    })();
+  </script>
+</body>
+</html>
