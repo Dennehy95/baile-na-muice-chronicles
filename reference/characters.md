@@ -200,6 +200,7 @@ Appearance and equipment notes are current as of December 2026.
 ## Maeve Silverthorn
 
 ![Portrait of Maeve Silverthorn](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/maeve-silverthorn.png)
+![Maeve laying a healing touch on a wound, golden light under her fingers, candlelit room](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/maeve-healing-touch.png)
 
 **Appearance**
 
