@@ -200,6 +200,7 @@ Appearance and equipment notes are current as of December 2026.
 ## Maeve Silverthorn
 
 ![Portrait of Maeve Silverthorn](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/maeve-silverthorn.png)
+![Maeve riding her grey-white warhorse under a full moon, ruined abbey behind](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/maeve-moonlit-ride.png)
 ![Maeve laying a healing touch on a wound, golden light under her fingers, candlelit room](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/maeve-healing-touch.png)
 
 **Appearance**
@@ -230,7 +231,7 @@ Appearance and equipment notes are current as of December 2026.
 
 **Distinctive details**
 
-> Moonlit, spectral look: a faint white glow around hair and cloak.
+> Crescent-moon motifs on her cloak clasp, belt and gear. Under moonlight, a faint spectral glow around her hair and cloak.
 
 **Presence & demeanor**
 
