@@ -34,6 +34,7 @@ Appearance and equipment notes are current as of December 2026.
 ## Broder
 
 ![Portrait of Broder](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/broder.png)
+![Broder standing in a fire-lit hall, greataxe planted at his side, fur mantle to the floor](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/broder-mead-hall-axe.png)
 
 **Appearance**
 
