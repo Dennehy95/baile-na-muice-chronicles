@@ -58,6 +58,7 @@ Appearance and equipment notes are current as of December 2026.
 ## Faolán
 
 ![Portrait of Faolán](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/faolan.png)
+![Faolán seated against a stone wall with a wooden mug, ruined abbey behind](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/faolan-seated-ruins.png)
 ![Faolán seated by the inn fireplace, shillelagh and shield beside him](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/faolan-inn-fireside.png)
 ![Faolán casting shillelagh: green glow, vines and extra bloom on the staff](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/faolan-casting-shillelagh.png)
 ![Faolán casting Thunderwave: pulsing waves of light purple](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/faolan-thunderwave.png)
@@ -72,7 +73,7 @@ Appearance and equipment notes are current as of December 2026.
 
 **Equipment & weapons**
 
-> Shillelagh (quarterstaff), normal state: a gnarled, knotted dark wooden staff roughly his own height, with a curled, hooked top. A sprig of mistletoe (green leaves, white berries) sits at the top, and small shamrocks are pressed into the wood along the shaft. No glow. When he casts shillelagh: the staff glows soft green, with extra bloom, more mistletoe and shamrock, and green vines winding the length of the shaft. Wooden mug (in the portrait). He usually carries books, calligraphy supplies and herbalism supplies (herb pouch, small tools), worn at his belt or in a satchel. Shield: a plain, standard round wooden shield with an iron rim and boss, with no paint, emblem or decoration. Spells seen in play: Produce Flame, Create Water, Thunderwave, Healing Word.
+> Shillelagh (quarterstaff), normal state: a gnarled, knotted dark wooden staff roughly his own height, with a curled, hooked top. A sprig of mistletoe (green leaves, white berries) sits at the top, and small shamrocks are pressed into the wood along the shaft. No glow. When he casts shillelagh: the staff glows soft green, with extra bloom, more mistletoe and shamrock, and green vines winding the length of the shaft. Wooden mug (in the seated portrait). He usually carries books, calligraphy supplies and herbalism supplies (herb pouch, small tools), worn at his belt or in a satchel. Shield: a plain, standard round wooden shield with an iron rim and boss, with no paint, emblem or decoration. Spells seen in play: Produce Flame, Create Water, Thunderwave, Healing Word.
 
 **Equipment snapshot**
 
@@ -303,10 +304,11 @@ Appearance and equipment notes are current as of December 2026.
 ## Torin Mór
 
 ![Portrait of Torin Mór](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/torin-mor.png)
+![Torin Mór among misty ruins and heather, staff in hand](https://dennehy95.github.io/baile-na-muice-chronicles/reference/images/torin-mor-misty-ruins.png)
 
 **Appearance**
 
-> A 7'4" goliath monk descended from cloud giants, with weathered stone-grey skin marked with swirling storm-cloud patterns. Powerful, lean-muscled frame, close-cropped dark hair and a full dark beard. Calm, focused expression; reads as a disciplined fighter.
+> A 7'4" goliath monk descended from cloud giants, with weathered stone-grey skin marked with swirling storm-cloud patterns. Powerful, lean-muscled frame, close-cropped dark brown hair, shorter at the sides, and a full reddish-brown beard. Calm, focused expression; reads as a disciplined fighter.
 
 **Clothing & armour**
 
@@ -314,7 +316,7 @@ Appearance and equipment notes are current as of December 2026.
 
 **Equipment & weapons**
 
-> Quarterstaff. A small pipe or flute-like item and a blade hang at his belt, with a satchel at the hip. Spells seen in play: Sacred Flame, Guidance.
+> Quarterstaff. A small wooden flute and a pair of knives hang at his belt, with pouches at the hip and a bedroll pack on his back. Spells seen in play: Sacred Flame, Guidance.
 
 **Equipment snapshot**
 
@@ -326,7 +328,7 @@ Appearance and equipment notes are current as of December 2026.
 
 **Image-generation notes**
 
-> Monk, not a heavy fighter: keep him unarmored with the quarterstaff. Stone-grey skin with swirling storm-cloud markings, close-cropped hair, dark beard, saffron-ochre tunic and moss-green cloak against misty ruins and heather. Tall (7'4") and broad, with Mórchloch the largest in the party.
+> Monk, not a heavy fighter: keep him unarmored with the quarterstaff. Stone-grey skin with swirling storm-cloud markings, close-cropped hair, reddish-brown beard, saffron-ochre tunic and moss-green cloak, against stone cloisters, misty ruins or heather. Tall (7'4") and broad, with Mórchloch the largest in the party.
 
 ## Gear Log
 
